@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FAFF"/>
+      <stop offset="100%" stop-color="#EEF2FF"/>
+    </linearGradient>
+    <linearGradient id="accent1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="1920" height="1080" fill="url(#bg1)"/>
+  <!-- Decorative circles -->
+  <circle cx="150" cy="150" r="120" fill="#6366F1" opacity="0.08"/>
+  <circle cx="1800" cy="900" r="180" fill="#8B5CF6" opacity="0.07"/>
+  <circle cx="1700" cy="200" r="80" fill="#EC4899" opacity="0.08"/>
+  <circle cx="300" cy="850" r="100" fill="#06B6D4" opacity="0.08"/>
+  <!-- Decorative dots pattern -->
+  <g opacity="0.12" fill="#6366F1">
+    <circle cx="1500" cy="100" r="4"/><circle cx="1530" cy="100" r="4"/><circle cx="1560" cy="100" r="4"/><circle cx="1590" cy="100" r="4"/>
+    <circle cx="1500" cy="130" r="4"/><circle cx="1530" cy="130" r="4"/><circle cx="1560" cy="130" r="4"/><circle cx="1590" cy="130" r="4"/>
+    <circle cx="1500" cy="160" r="4"/><circle cx="1530" cy="160" r="4"/><circle cx="1560" cy="160" r="4"/><circle cx="1590" cy="160" r="4"/>
+  </g>
+  <!-- Data flow lines -->
+  <g stroke="#6366F1" stroke-width="2" fill="none" opacity="0.15">
+    <path d="M0,400 Q200,350 400,400 T800,400"/>
+    <path d="M1120,680 Q1320,630 1520,680 T1920,680"/>
+  </g>
+  <!-- Central icon cluster: Database + Gears + Cloud + Connections -->
+  <!-- Database icon -->
+  <g transform="translate(760,180)">
+    <ellipse cx="50" cy="15" rx="45" ry="15" fill="#6366F1" opacity="0.9"/>
+    <rect x="5" y="15" width="90" height="60" fill="#6366F1" opacity="0.85"/>
+    <ellipse cx="50" cy="75" rx="45" ry="15" fill="#818CF8"/>
+    <ellipse cx="50" cy="45" rx="45" ry="15" fill="none" stroke="#C7D2FE" stroke-width="1.5"/>
+    <ellipse cx="50" cy="15" rx="45" ry="15" fill="none" stroke="#C7D2FE" stroke-width="1.5"/>
+  </g>
+  <!-- Cloud icon -->
+  <g transform="translate(1050,200)">
+    <path d="M30,60 Q5,60 5,42 Q5,25 25,22 Q28,5 48,5 Q68,5 70,22 Q90,22 90,40 Q90,60 70,60 Z" fill="#06B6D4" opacity="0.85"/>
+    <path d="M30,60 Q5,60 5,42 Q5,25 25,22 Q28,5 48,5 Q68,5 70,22 Q90,22 90,40 Q90,60 70,60 Z" fill="none" stroke="#67E8F9" stroke-width="1.5"/>
+  </g>
+  <!-- Gear icon -->
+  <g transform="translate(680,220)">
+    <circle cx="30" cy="30" r="18" fill="#EC4899" opacity="0.85"/>
+    <circle cx="30" cy="30" r="8" fill="#FDF2F8"/>
+    <g stroke="#EC4899" stroke-width="4" opacity="0.85">
+      <line x1="30" y1="5" x2="30" y2="15"/>
+      <line x1="30" y1="45" x2="30" y2="55"/>
+      <line x1="5" y1="30" x2="15" y2="30"/>
+      <line x1="45" y1="30" x2="55" y2="30"/>
+    </g>
+  </g>
+  <!-- Shield/Governance icon -->
+  <g transform="translate(1170,220)">
+    <path d="M25,5 L45,15 L45,35 Q45,55 25,60 Q5,55 5,35 L5,15 Z" fill="#10B981" opacity="0.85"/>
+    <polyline points="15,32 22,40 37,24" fill="none" stroke="#ECFDF5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- Connection lines between icons -->
+  <g stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="6,4" opacity="0.3">
+    <line x1="735" y1="250" x2="770" y2="240"/>
+    <line x1="850" y1="230" x2="1050" y2="235"/>
+    <line x1="1140" y1="240" x2="1170" y2="245"/>
+  </g>
+  <!-- Main Heading -->
+  <text x="960" y="420" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="56" fill="#1E1B4B" letter-spacing="-1">Talend Data Fabric in 2026: A Complete Guide</text>
+  <text x="960" y="490" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="56" fill="#1E1B4B" letter-spacing="-1">to Unified Data Management</text>
+  <!-- Subheading -->
+  <text x="960" y="560" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="26" fill="#475569" letter-spacing="0.3">Explore Talend's Architecture, Data Integration, Quality, Governance,</text>
+  <text x="960" y="596" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="26" fill="#475569" letter-spacing="0.3">Pricing, and Positioning in the Qlik Era.</text>
+  <!-- Decorative bar -->
+  <rect x="860" y="630" width="200" height="4" rx="2" fill="url(#accent1)"/>
+  <!-- Data nodes bottom decoration -->
+  <g transform="translate(300,720)">
+    <rect x="0" y="0" width="180" height="80" rx="12" fill="white" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="15" y="15" width="40" height="40" rx="8" fill="#6366F1" opacity="0.15"/>
+    <rect x="23" y="23" width="24" height="24" rx="4" fill="#6366F1"/>
+    <text x="70" y="35" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="14" fill="#334155">Integration</text>
+    <text x="70" y="55" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="12" fill="#94A3B8">ETL &amp; ELT</text>
+  </g>
+  <g transform="translate(560,720)">
+    <rect x="0" y="0" width="180" height="80" rx="12" fill="white" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="15" y="15" width="40" height="40" rx="8" fill="#06B6D4" opacity="0.15"/>
+    <circle cx="35" cy="35" r="12" fill="#06B6D4"/>
+    <text x="70" y="35" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="14" fill="#334155">Quality</text>
+    <text x="70" y="55" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="12" fill="#94A3B8">Trust Score</text>
+  </g>
+  <g transform="translate(820,720)">
+    <rect x="0" y="0" width="180" height="80" rx="12" fill="white" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="15" y="15" width="40" height="40" rx="8" fill="#EC4899" opacity="0.15"/>
+    <path d="M27,25 L43,25 L43,45 L27,45 Z" fill="#EC4899"/>
+    <text x="70" y="35" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="14" fill="#334155">Governance</text>
+    <text x="70" y="55" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="12" fill="#94A3B8">Compliance</text>
+  </g>
+  <g transform="translate(1080,720)">
+    <rect x="0" y="0" width="180" height="80" rx="12" fill="white" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="15" y="15" width="40" height="40" rx="8" fill="#F59E0B" opacity="0.15"/>
+    <path d="M28,42 L35,25 L42,42 Z" fill="#F59E0B"/>
+    <text x="70" y="35" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="14" fill="#334155">Architecture</text>
+    <text x="70" y="55" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="12" fill="#94A3B8">Metadata</text>
+  </g>
+  <g transform="translate(1340,720)">
+    <rect x="0" y="0" width="180" height="80" rx="12" fill="white" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="15" y="15" width="40" height="40" rx="8" fill="#10B981" opacity="0.15"/>
+    <path d="M25,35 Q35,20 45,35 Q35,50 25,35 Z" fill="#10B981"/>
+    <text x="70" y="35" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="14" fill="#334155">Pricing</text>
+    <text x="70" y="55" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="12" fill="#94A3B8">Plans &amp; TCO</text>
+  </g>
+  <!-- Connecting lines to cards -->
+  <g stroke="#CBD5E1" stroke-width="1" opacity="0.4">
+    <line x1="390" y1="700" x2="500" y2="660"/>
+    <line x1="650" y1="700" x2="700" y2="660"/>
+    <line x1="910" y1="700" x2="960" y2="660"/>
+    <line x1="1170" y1="700" x2="1200" y2="660"/>
+    <line x1="1430" y1="700" x2="1400" y2="660"/>
+  </g>
+  <!-- Company branding -->
+  <text x="960" y="920" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" fill="#6366F1" letter-spacing="2">THINK FUTURE TECHNOLOGIES</text>
+  <!-- Bottom accent line -->
+  <rect x="0" y="1070" width="1920" height="10" fill="url(#accent1)"/>
+  <!-- Corner accent shapes -->
+  <path d="M0,0 L80,0 L0,80 Z" fill="#6366F1" opacity="0.1"/>
+  <path d="M1920,1080 L1840,1080 L1920,1000 Z" fill="#8B5CF6" opacity="0.1"/>
+</svg>

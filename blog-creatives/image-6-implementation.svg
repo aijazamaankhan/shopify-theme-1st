@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <linearGradient id="bg6" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAFBFF"/>
+      <stop offset="100%" stop-color="#ECFDF5"/>
+    </linearGradient>
+    <linearGradient id="accent6" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bg6)"/>
+  <circle cx="1800" cy="200" r="160" fill="#10B981" opacity="0.05"/>
+  <circle cx="120" cy="850" r="130" fill="#3B82F6" opacity="0.05"/>
+  <!-- Heading -->
+  <text x="960" y="100" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="48" fill="#1E1B4B" letter-spacing="-1">Implementing Talend Data Fabric:</text>
+  <text x="960" y="162" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="48" fill="#1E1B4B" letter-spacing="-1">Roadmap, Best Practices, and Considerations</text>
+  <text x="960" y="215" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="21" fill="#64748B">Plan Your Pilot, Infrastructure, Team Roles, Governance Rollout,</text>
+  <text x="960" y="245" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="21" fill="#64748B">Security Requirements, and Long-Term Platform Strategy.</text>
+  <rect x="860" y="270" width="200" height="4" rx="2" fill="url(#accent6)"/>
+  <!-- Roadmap Timeline -->
+  <!-- Timeline line -->
+  <line x1="200" y1="420" x2="1720" y2="420" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round"/>
+  <!-- Phase 1: Pilot -->
+  <g transform="translate(300,350)">
+    <circle cx="0" cy="70" r="18" fill="#6366F1" stroke="white" stroke-width="4"/>
+    <text x="0" y="76" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="14" fill="white">1</text>
+    <rect x="-110" y="110" width="220" height="140" rx="14" fill="white" stroke="#6366F1" stroke-width="1.5"/>
+    <!-- Rocket/pilot icon -->
+    <circle cx="0" cy="145" r="20" fill="#6366F1" opacity="0.1"/>
+    <path d="M-5,155 L0,135 L5,155 Z" fill="#6366F1" opacity="0.7"/>
+    <circle cx="0" cy="140" r="3" fill="#6366F1"/>
+    <text x="0" y="180" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="16" fill="#1E1B4B">Pilot Phase</text>
+    <text x="0" y="200" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="13" fill="#64748B">POC, Use Case Selection</text>
+    <text x="0" y="218" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="13" fill="#64748B">Team Onboarding</text>
+    <text x="0" y="30" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="13" fill="#6366F1">Month 1-2</text>
+  </g>
+  <!-- Phase 2: Infrastructure -->
+  <g transform="translate(680,350)">
+    <circle cx="0" cy="70" r="18" fill="#06B6D4" stroke="white" stroke-width="4"/>
+    <text x="0" y="76" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="14" fill="white">2</text>
+    <rect x="-110" y="110" width="220" height="140" rx="14" fill="white" stroke="#06B6D4" stroke-width="1.5"/>
+    <!-- Server/infra icon -->
+    <circle cx="0" cy="145" r="20" fill="#06B6D4" opacity="0.1"/>
+    <rect x="-10" y="135" width="20" height="6" rx="2" fill="#06B6D4"/>
+    <rect x="-10" y="144" width="20" height="6" rx="2" fill="#06B6D4" opacity="0.6"/>
+    <rect x="-10" y="153" width="20" height="6" rx="2" fill="#06B6D4" opacity="0.3"/>
+    <text x="0" y="180" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="16" fill="#1E1B4B">Infrastructure</text>
+    <text x="0" y="200" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="13" fill="#64748B">Environment Setup</text>
+    <text x="0" y="218" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="13" fill="#64748B">Pipeline Development</text>
+    <text x="0" y="30" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="13" fill="#06B6D4">Month 3-4</text>
+  </g>
+  <!-- Phase 3: Governance -->
+  <g transform="translate(1060,350)">
+    <circle cx="0" cy="70" r="18" fill="#EC4899" stroke="white" stroke-width="4"/>
+    <text x="0" y="76" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="14" fill="white">3</text>
+    <rect x="-110" y="110" width="220" height="140" rx="14" fill="white" stroke="#EC4899" stroke-width="1.5"/>
+    <!-- Shield/governance icon -->
+    <circle cx="0" cy="145" r="20" fill="#EC4899" opacity="0.1"/>
+    <path d="M-8,135 L0,131 L8,135 L8,150 Q8,158 0,160 Q-8,158 -8,150 Z" fill="#EC4899" opacity="0.7"/>
+    <text x="0" y="180" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="16" fill="#1E1B4B">Governance</text>
+    <text x="0" y="200" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="13" fill="#64748B">Policies, Access Control</text>
+    <text x="0" y="218" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="13" fill="#64748B">Compliance Framework</text>
+    <text x="0" y="30" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="13" fill="#EC4899">Month 5-6</text>
+  </g>
+  <!-- Phase 4: Scale -->
+  <g transform="translate(1440,350)">
+    <circle cx="0" cy="70" r="18" fill="#10B981" stroke="white" stroke-width="4"/>
+    <text x="0" y="76" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="14" fill="white">4</text>
+    <rect x="-110" y="110" width="220" height="140" rx="14" fill="white" stroke="#10B981" stroke-width="1.5"/>
+    <!-- Growth/scale icon -->
+    <circle cx="0" cy="145" r="20" fill="#10B981" opacity="0.1"/>
+    <polyline points="-10,155 -3,145 4,150 12,135" fill="none" stroke="#10B981" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="9,132 15,132 15,138" fill="#10B981"/>
+    <text x="0" y="180" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="16" fill="#1E1B4B">Scale &amp; Optimize</text>
+    <text x="0" y="200" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="13" fill="#64748B">Enterprise Rollout</text>
+    <text x="0" y="218" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="13" fill="#64748B">Long-Term Strategy</text>
+    <text x="0" y="30" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="13" fill="#10B981">Month 7+</text>
+  </g>
+  <!-- Best Practices section -->
+  <g transform="translate(200,620)">
+    <!-- Card: Team Roles -->
+    <rect x="0" y="0" width="460" height="120" rx="14" fill="white" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="20" y="20" width="50" height="50" rx="10" fill="#6366F1" opacity="0.1"/>
+    <!-- People icon -->
+    <circle cx="40" cy="35" r="7" fill="#6366F1" opacity="0.7"/>
+    <circle cx="52" cy="35" r="7" fill="#6366F1" opacity="0.4"/>
+    <path d="M30,55 Q30,47 40,45 Q50,47 50,55" fill="#6366F1" opacity="0.5"/>
+    <text x="85" y="42" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="18" fill="#1E1B4B">Team Roles &amp; Skills</text>
+    <text x="85" y="65" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="14" fill="#64748B">Data engineers, stewards, analysts</text>
+    <text x="85" y="85" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="14" fill="#64748B">and platform administrators</text>
+  </g>
+  <g transform="translate(730,620)">
+    <rect x="0" y="0" width="460" height="120" rx="14" fill="white" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="20" y="20" width="50" height="50" rx="10" fill="#EC4899" opacity="0.1"/>
+    <!-- Lock/security icon -->
+    <rect x="32" y="40" width="18" height="14" rx="3" fill="#EC4899" opacity="0.8"/>
+    <path d="M35,40 L35,34 Q35,28 41,28 Q47,28 47,34 L47,40" fill="none" stroke="#EC4899" stroke-width="2"/>
+    <text x="85" y="42" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="18" fill="#1E1B4B">Security &amp; Certifications</text>
+    <text x="85" y="65" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="14" fill="#64748B">SOC 2, GDPR, HIPAA compliance</text>
+    <text x="85" y="85" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="14" fill="#64748B">and encryption standards</text>
+  </g>
+  <g transform="translate(1260,620)">
+    <rect x="0" y="0" width="460" height="120" rx="14" fill="white" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="20" y="20" width="50" height="50" rx="10" fill="#F59E0B" opacity="0.1"/>
+    <!-- Checklist icon -->
+    <rect x="32" y="26" width="18" height="22" rx="2" fill="#F59E0B" opacity="0.3"/>
+    <polyline points="35,32 37,35 42,30" fill="none" stroke="#F59E0B" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="35" y1="40" x2="47" y2="40" stroke="#F59E0B" stroke-width="1.5" stroke-linecap="round"/>
+    <text x="85" y="42" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="18" fill="#1E1B4B">Best Practices</text>
+    <text x="85" y="65" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="14" fill="#64748B">Start small, iterate fast</text>
+    <text x="85" y="85" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="14" fill="#64748B">and measure outcomes</text>
+  </g>
+  <!-- Phased adoption visual -->
+  <g transform="translate(200,790)">
+    <rect x="0" y="0" width="1520" height="70" rx="14" fill="white" stroke="#E2E8F0" stroke-width="1.5"/>
+    <text x="30" y="42" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="16" fill="#334155">Phased Adoption:</text>
+    <!-- Progress bar -->
+    <rect x="210" y="22" width="1200" height="26" rx="13" fill="#F1F5F9"/>
+    <rect x="210" y="22" width="300" height="26" rx="13" fill="#6366F1"/>
+    <rect x="510" y="22" width="300" height="26" rx="0" fill="#06B6D4"/>
+    <rect x="810" y="22" width="300" height="26" rx="0" fill="#EC4899"/>
+    <rect x="1110" y="22" width="300" height="26" rx="13" fill="#10B981"/>
+    <text x="360" y="40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="12" fill="white">Pilot</text>
+    <text x="660" y="40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="12" fill="white">Build</text>
+    <text x="960" y="40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="12" fill="white">Govern</text>
+    <text x="1260" y="40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="12" fill="white">Scale</text>
+  </g>
+  <!-- Company branding -->
+  <text x="960" y="950" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" fill="#10B981" letter-spacing="2">THINK FUTURE TECHNOLOGIES</text>
+  <rect x="0" y="1070" width="1920" height="10" fill="url(#accent6)"/>
+  <path d="M0,0 L60,0 L0,60 Z" fill="#10B981" opacity="0.1"/>
+  <path d="M1920,1080 L1860,1080 L1920,1020 Z" fill="#3B82F6" opacity="0.1"/>
+</svg>

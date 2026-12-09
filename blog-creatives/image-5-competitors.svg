@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAFBFF"/>
+      <stop offset="100%" stop-color="#FDF2F8"/>
+    </linearGradient>
+    <linearGradient id="accent5" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#EC4899"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bg5)"/>
+  <circle cx="1750" cy="180" r="120" fill="#EC4899" opacity="0.05"/>
+  <circle cx="170" cy="880" r="140" fill="#8B5CF6" opacity="0.05"/>
+  <!-- Heading -->
+  <text x="960" y="100" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="48" fill="#1E1B4B" letter-spacing="-1">Talend Data Fabric vs. Informatica,</text>
+  <text x="960" y="162" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="48" fill="#1E1B4B" letter-spacing="-1">Fivetran, and Matillion</text>
+  <text x="960" y="215" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="21" fill="#64748B">Compare Platform Capabilities, Governance, Deployment Complexity,</text>
+  <text x="960" y="245" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="21" fill="#64748B">and Best-Fit Scenarios for Enterprise Data Teams.</text>
+  <rect x="860" y="270" width="200" height="4" rx="2" fill="url(#accent5)"/>
+  <!-- Comparison Table Visual -->
+  <!-- Table header -->
+  <g transform="translate(200,320)">
+    <rect x="0" y="0" width="1520" height="60" rx="12" fill="#6366F1" opacity="0.08"/>
+    <text x="140" y="38" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="16" fill="#64748B">CAPABILITY</text>
+    <text x="500" y="38" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="16" fill="#6366F1">Talend</text>
+    <text x="780" y="38" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="16" fill="#EC4899">Informatica</text>
+    <text x="1060" y="38" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="16" fill="#06B6D4">Fivetran</text>
+    <text x="1340" y="38" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="16" fill="#F59E0B">Matillion</text>
+  </g>
+  <!-- Table rows -->
+  <g transform="translate(200,390)">
+    <!-- Row 1 -->
+    <rect x="0" y="0" width="1520" height="55" rx="8" fill="white" stroke="#F1F5F9" stroke-width="1"/>
+    <text x="30" y="34" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="15" fill="#334155">Data Integration</text>
+    <!-- Filled circles as ratings -->
+    <g transform="translate(470,18)"><circle cx="10" r="8" cy="10" fill="#6366F1"/><circle cx="30" r="8" cy="10" fill="#6366F1"/><circle cx="50" r="8" cy="10" fill="#6366F1"/><circle cx="70" r="8" cy="10" fill="#6366F1" opacity="0.3"/></g>
+    <g transform="translate(750,18)"><circle cx="10" r="8" cy="10" fill="#EC4899"/><circle cx="30" r="8" cy="10" fill="#EC4899"/><circle cx="50" r="8" cy="10" fill="#EC4899"/><circle cx="70" r="8" cy="10" fill="#EC4899"/></g>
+    <g transform="translate(1030,18)"><circle cx="10" r="8" cy="10" fill="#06B6D4"/><circle cx="30" r="8" cy="10" fill="#06B6D4"/><circle cx="50" r="8" cy="10" fill="#06B6D4"/><circle cx="70" r="8" cy="10" fill="#06B6D4" opacity="0.3"/></g>
+    <g transform="translate(1310,18)"><circle cx="10" r="8" cy="10" fill="#F59E0B"/><circle cx="30" r="8" cy="10" fill="#F59E0B"/><circle cx="50" r="8" cy="10" fill="#F59E0B" opacity="0.3"/><circle cx="70" r="8" cy="10" fill="#F59E0B" opacity="0.3"/></g>
+    <!-- Row 2 -->
+    <rect x="0" y="65" width="1520" height="55" rx="8" fill="#FAFBFF" stroke="#F1F5F9" stroke-width="1"/>
+    <text x="30" y="99" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="15" fill="#334155">Data Quality</text>
+    <g transform="translate(470,83)"><circle cx="10" r="8" cy="10" fill="#6366F1"/><circle cx="30" r="8" cy="10" fill="#6366F1"/><circle cx="50" r="8" cy="10" fill="#6366F1"/><circle cx="70" r="8" cy="10" fill="#6366F1"/></g>
+    <g transform="translate(750,83)"><circle cx="10" r="8" cy="10" fill="#EC4899"/><circle cx="30" r="8" cy="10" fill="#EC4899"/><circle cx="50" r="8" cy="10" fill="#EC4899"/><circle cx="70" r="8" cy="10" fill="#EC4899" opacity="0.3"/></g>
+    <g transform="translate(1030,83)"><circle cx="10" r="8" cy="10" fill="#06B6D4" opacity="0.3"/><circle cx="30" r="8" cy="10" fill="#06B6D4" opacity="0.3"/><circle cx="50" r="8" cy="10" fill="#06B6D4" opacity="0.3"/><circle cx="70" r="8" cy="10" fill="#06B6D4" opacity="0.3"/></g>
+    <g transform="translate(1310,83)"><circle cx="10" r="8" cy="10" fill="#F59E0B"/><circle cx="30" r="8" cy="10" fill="#F59E0B" opacity="0.3"/><circle cx="50" r="8" cy="10" fill="#F59E0B" opacity="0.3"/><circle cx="70" r="8" cy="10" fill="#F59E0B" opacity="0.3"/></g>
+    <!-- Row 3 -->
+    <rect x="0" y="130" width="1520" height="55" rx="8" fill="white" stroke="#F1F5F9" stroke-width="1"/>
+    <text x="30" y="164" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="15" fill="#334155">Governance</text>
+    <g transform="translate(470,148)"><circle cx="10" r="8" cy="10" fill="#6366F1"/><circle cx="30" r="8" cy="10" fill="#6366F1"/><circle cx="50" r="8" cy="10" fill="#6366F1"/><circle cx="70" r="8" cy="10" fill="#6366F1" opacity="0.3"/></g>
+    <g transform="translate(750,148)"><circle cx="10" r="8" cy="10" fill="#EC4899"/><circle cx="30" r="8" cy="10" fill="#EC4899"/><circle cx="50" r="8" cy="10" fill="#EC4899"/><circle cx="70" r="8" cy="10" fill="#EC4899"/></g>
+    <g transform="translate(1030,148)"><circle cx="10" r="8" cy="10" fill="#06B6D4"/><circle cx="30" r="8" cy="10" fill="#06B6D4" opacity="0.3"/><circle cx="50" r="8" cy="10" fill="#06B6D4" opacity="0.3"/><circle cx="70" r="8" cy="10" fill="#06B6D4" opacity="0.3"/></g>
+    <g transform="translate(1310,148)"><circle cx="10" r="8" cy="10" fill="#F59E0B"/><circle cx="30" r="8" cy="10" fill="#F59E0B"/><circle cx="50" r="8" cy="10" fill="#F59E0B" opacity="0.3"/><circle cx="70" r="8" cy="10" fill="#F59E0B" opacity="0.3"/></g>
+    <!-- Row 4 -->
+    <rect x="0" y="195" width="1520" height="55" rx="8" fill="#FAFBFF" stroke="#F1F5F9" stroke-width="1"/>
+    <text x="30" y="229" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="15" fill="#334155">Deployment Ease</text>
+    <g transform="translate(470,213)"><circle cx="10" r="8" cy="10" fill="#6366F1"/><circle cx="30" r="8" cy="10" fill="#6366F1"/><circle cx="50" r="8" cy="10" fill="#6366F1" opacity="0.3"/><circle cx="70" r="8" cy="10" fill="#6366F1" opacity="0.3"/></g>
+    <g transform="translate(750,213)"><circle cx="10" r="8" cy="10" fill="#EC4899"/><circle cx="30" r="8" cy="10" fill="#EC4899"/><circle cx="50" r="8" cy="10" fill="#EC4899" opacity="0.3"/><circle cx="70" r="8" cy="10" fill="#EC4899" opacity="0.3"/></g>
+    <g transform="translate(1030,213)"><circle cx="10" r="8" cy="10" fill="#06B6D4"/><circle cx="30" r="8" cy="10" fill="#06B6D4"/><circle cx="50" r="8" cy="10" fill="#06B6D4"/><circle cx="70" r="8" cy="10" fill="#06B6D4"/></g>
+    <g transform="translate(1310,213)"><circle cx="10" r="8" cy="10" fill="#F59E0B"/><circle cx="30" r="8" cy="10" fill="#F59E0B"/><circle cx="50" r="8" cy="10" fill="#F59E0B"/><circle cx="70" r="8" cy="10" fill="#F59E0B" opacity="0.3"/></g>
+    <!-- Row 5 -->
+    <rect x="0" y="260" width="1520" height="55" rx="8" fill="white" stroke="#F1F5F9" stroke-width="1"/>
+    <text x="30" y="294" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="15" fill="#334155">Pricing Value</text>
+    <g transform="translate(470,278)"><circle cx="10" r="8" cy="10" fill="#6366F1"/><circle cx="30" r="8" cy="10" fill="#6366F1"/><circle cx="50" r="8" cy="10" fill="#6366F1"/><circle cx="70" r="8" cy="10" fill="#6366F1" opacity="0.3"/></g>
+    <g transform="translate(750,278)"><circle cx="10" r="8" cy="10" fill="#EC4899"/><circle cx="30" r="8" cy="10" fill="#EC4899"/><circle cx="50" r="8" cy="10" fill="#EC4899" opacity="0.3"/><circle cx="70" r="8" cy="10" fill="#EC4899" opacity="0.3"/></g>
+    <g transform="translate(1030,278)"><circle cx="10" r="8" cy="10" fill="#06B6D4"/><circle cx="30" r="8" cy="10" fill="#06B6D4"/><circle cx="50" r="8" cy="10" fill="#06B6D4"/><circle cx="70" r="8" cy="10" fill="#06B6D4" opacity="0.3"/></g>
+    <g transform="translate(1310,278)"><circle cx="10" r="8" cy="10" fill="#F59E0B"/><circle cx="30" r="8" cy="10" fill="#F59E0B"/><circle cx="50" r="8" cy="10" fill="#F59E0B"/><circle cx="70" r="8" cy="10" fill="#F59E0B"/></g>
+  </g>
+  <!-- Use case badges -->
+  <g transform="translate(200,780)">
+    <rect x="0" y="0" width="350" height="60" rx="12" fill="white" stroke="#6366F1" stroke-width="1.5"/>
+    <circle cx="35" cy="30" r="16" fill="#6366F1" opacity="0.12"/>
+    <rect cx="35" cy="30" x="27" y="22" width="16" height="16" rx="3" fill="#6366F1"/>
+    <text x="60" y="35" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="15" fill="#334155">Enterprise Data Warehousing</text>
+  </g>
+  <g transform="translate(590,780)">
+    <rect x="0" y="0" width="350" height="60" rx="12" fill="white" stroke="#EC4899" stroke-width="1.5"/>
+    <circle cx="35" cy="30" r="16" fill="#EC4899" opacity="0.12"/>
+    <path d="M27,22 L43,22 L43,38 L27,38 Z" fill="#EC4899"/>
+    <text x="60" y="35" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="15" fill="#334155">Cloud Data Migration</text>
+  </g>
+  <g transform="translate(980,780)">
+    <rect x="0" y="0" width="350" height="60" rx="12" fill="white" stroke="#06B6D4" stroke-width="1.5"/>
+    <circle cx="35" cy="30" r="16" fill="#06B6D4" opacity="0.12"/>
+    <circle cx="35" cy="30" r="8" fill="#06B6D4"/>
+    <text x="60" y="35" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="15" fill="#334155">Real-Time Analytics</text>
+  </g>
+  <g transform="translate(1370,780)">
+    <rect x="0" y="0" width="350" height="60" rx="12" fill="white" stroke="#F59E0B" stroke-width="1.5"/>
+    <circle cx="35" cy="30" r="16" fill="#F59E0B" opacity="0.12"/>
+    <path d="M28,38 L35,22 L42,38 Z" fill="#F59E0B"/>
+    <text x="60" y="35" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="15" fill="#334155">Regulatory Compliance</text>
+  </g>
+  <!-- Company branding -->
+  <text x="960" y="930" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" fill="#EC4899" letter-spacing="2">THINK FUTURE TECHNOLOGIES</text>
+  <rect x="0" y="1070" width="1920" height="10" fill="url(#accent5)"/>
+</svg>
