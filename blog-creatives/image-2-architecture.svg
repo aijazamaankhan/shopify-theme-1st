@@ -1,122 +1,101 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
   <defs>
     <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#FAFBFF"/>
-      <stop offset="100%" stop-color="#F0F4FF"/>
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="50%" stop-color="#EEF2FF"/>
+      <stop offset="100%" stop-color="#FDF2F8"/>
     </linearGradient>
-    <linearGradient id="accent2" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#3B82F6"/>
-      <stop offset="100%" stop-color="#8B5CF6"/>
+    <linearGradient id="g2a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="g2b" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EC4899"/>
+      <stop offset="100%" stop-color="#F43F5E"/>
+    </linearGradient>
+    <linearGradient id="g2c" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <linearGradient id="g2d" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="30%" stop-color="#7C3AED"/>
+      <stop offset="60%" stop-color="#EC4899"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="g2e" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
     </linearGradient>
   </defs>
   <rect width="1920" height="1080" fill="url(#bg2)"/>
-  <!-- Decorative elements -->
-  <circle cx="100" cy="100" r="150" fill="#3B82F6" opacity="0.05"/>
-  <circle cx="1850" cy="950" r="200" fill="#8B5CF6" opacity="0.05"/>
-  <rect x="1700" y="80" width="120" height="120" rx="20" fill="#EC4899" opacity="0.06" transform="rotate(15,1760,140)"/>
-  <!-- Grid dots -->
-  <g opacity="0.08" fill="#3B82F6">
-    <circle cx="80" cy="400" r="3"/><circle cx="110" cy="400" r="3"/><circle cx="140" cy="400" r="3"/>
-    <circle cx="80" cy="430" r="3"/><circle cx="110" cy="430" r="3"/><circle cx="140" cy="430" r="3"/>
-    <circle cx="80" cy="460" r="3"/><circle cx="110" cy="460" r="3"/><circle cx="140" cy="460" r="3"/>
-    <circle cx="1780" cy="400" r="3"/><circle cx="1810" cy="400" r="3"/><circle cx="1840" cy="400" r="3"/>
-    <circle cx="1780" cy="430" r="3"/><circle cx="1810" cy="430" r="3"/><circle cx="1840" cy="430" r="3"/>
-    <circle cx="1780" cy="460" r="3"/><circle cx="1810" cy="460" r="3"/><circle cx="1840" cy="460" r="3"/>
-  </g>
+  <!-- Large colorful background blobs -->
+  <circle cx="200" cy="200" r="250" fill="#2563EB" opacity="0.06"/>
+  <circle cx="1750" cy="250" r="200" fill="#EC4899" opacity="0.07"/>
+  <circle cx="1800" cy="850" r="280" fill="#7C3AED" opacity="0.05"/>
+  <circle cx="150" cy="850" r="200" fill="#F59E0B" opacity="0.06"/>
+  <!-- Hub and spoke architecture -->
+  <!-- Outer ring -->
+  <circle cx="960" cy="650" r="260" fill="none" stroke="#7C3AED" stroke-width="2" stroke-dasharray="10,8" opacity="0.15"/>
+  <circle cx="960" cy="650" r="180" fill="none" stroke="#2563EB" stroke-width="2" stroke-dasharray="8,6" opacity="0.12"/>
+  <!-- Central hub glow -->
+  <circle cx="960" cy="650" r="90" fill="#7C3AED" opacity="0.08"/>
+  <circle cx="960" cy="650" r="65" fill="url(#g2a)" opacity="0.15"/>
+  <!-- Hub icon: grid/metadata -->
+  <rect x="930" y="625" width="15" height="15" rx="3" fill="#2563EB" opacity="0.8"/>
+  <rect x="950" y="625" width="15" height="15" rx="3" fill="#7C3AED" opacity="0.8"/>
+  <rect x="970" y="625" width="15" height="15" rx="3" fill="#EC4899" opacity="0.8"/>
+  <rect x="930" y="645" width="15" height="15" rx="3" fill="#06B6D4" opacity="0.8"/>
+  <rect x="950" y="645" width="15" height="15" rx="3" fill="#F59E0B" opacity="0.8"/>
+  <rect x="970" y="645" width="15" height="15" rx="3" fill="#10B981" opacity="0.8"/>
+  <rect x="930" y="665" width="15" height="15" rx="3" fill="#F43F5E" opacity="0.8"/>
+  <rect x="950" y="665" width="15" height="15" rx="3" fill="#8B5CF6" opacity="0.8"/>
+  <rect x="970" y="665" width="15" height="15" rx="3" fill="#0EA5E9" opacity="0.8"/>
+  <!-- Spoke lines (colorful) -->
+  <line x1="960" y1="390" x2="960" y2="560" stroke="#2563EB" stroke-width="3" opacity="0.3"/>
+  <line x1="1220" y1="650" x2="1040" y2="650" stroke="#EC4899" stroke-width="3" opacity="0.3"/>
+  <line x1="960" y1="910" x2="960" y2="740" stroke="#06B6D4" stroke-width="3" opacity="0.3"/>
+  <line x1="700" y1="650" x2="880" y2="650" stroke="#10B981" stroke-width="3" opacity="0.3"/>
+  <line x1="1130" y1="470" x2="1020" y2="590" stroke="#F59E0B" stroke-width="3" opacity="0.3"/>
+  <!-- Node: Code brackets (top) -->
+  <circle cx="960" cy="375" r="45" fill="white" stroke="url(#g2a)" stroke-width="3"/>
+  <text x="960" y="384" text-anchor="middle" font-family="monospace" font-weight="700" font-size="28" fill="#2563EB">&lt;/&gt;</text>
+  <!-- Node: Dashboard (right) -->
+  <circle cx="1235" cy="650" r="45" fill="white" stroke="url(#g2b)" stroke-width="3"/>
+  <rect x="1215" y="632" width="12" height="34" rx="3" fill="#EC4899"/>
+  <rect x="1231" y="640" width="12" height="26" rx="3" fill="#F43F5E" opacity="0.7"/>
+  <rect x="1247" y="626" width="12" height="40" rx="3" fill="#EC4899" opacity="0.85"/>
+  <!-- Node: Server (bottom) -->
+  <circle cx="960" cy="925" r="45" fill="white" stroke="url(#g2c)" stroke-width="3"/>
+  <rect x="938" y="908" width="44" height="10" rx="3" fill="#06B6D4"/>
+  <rect x="938" y="922" width="44" height="10" rx="3" fill="#0EA5E9" opacity="0.7"/>
+  <rect x="938" y="936" width="44" height="10" rx="3" fill="#06B6D4" opacity="0.5"/>
+  <!-- Node: Folder (left) -->
+  <circle cx="685" cy="650" r="45" fill="white" stroke="url(#g2e)" stroke-width="3"/>
+  <path d="M665,640 L665,670 L705,670 L705,646 L690,646 L686,640 Z" fill="#10B981"/>
+  <!-- Node: Search (top-right) -->
+  <circle cx="1145" cy="455" r="45" fill="white" stroke="#F59E0B" stroke-width="3"/>
+  <circle cx="1138" cy="448" r="16" fill="none" stroke="#F59E0B" stroke-width="3.5"/>
+  <line x1="1150" y1="460" x2="1163" y2="473" stroke="#F59E0B" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Colorful floating accents -->
+  <circle cx="300" cy="450" r="18" fill="#EC4899" opacity="0.35"/>
+  <circle cx="250" cy="520" r="12" fill="#F59E0B" opacity="0.3"/>
+  <circle cx="350" cy="380" r="10" fill="#7C3AED" opacity="0.3"/>
+  <circle cx="1620" cy="450" r="16" fill="#06B6D4" opacity="0.35"/>
+  <circle cx="1680" cy="520" r="11" fill="#10B981" opacity="0.3"/>
+  <rect x="420" y="800" width="25" height="25" rx="4" fill="#F59E0B" opacity="0.25" transform="rotate(45,432,812)"/>
+  <rect x="1480" y="820" width="30" height="30" rx="5" fill="#EC4899" opacity="0.2" transform="rotate(45,1495,835)"/>
+  <rect x="500" y="350" width="20" height="20" rx="3" fill="#06B6D4" opacity="0.25" transform="rotate(45,510,360)"/>
   <!-- Heading -->
-  <text x="960" y="120" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="52" fill="#1E1B4B" letter-spacing="-1">What Is Talend Data Fabric</text>
-  <text x="960" y="185" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="52" fill="#1E1B4B" letter-spacing="-1">and How Does It Work?</text>
+  <text x="960" y="105" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="54" fill="#1E1B4B" letter-spacing="-1">What Is Talend Data Fabric</text>
+  <text x="960" y="175" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="54" fill="#1E1B4B" letter-spacing="-1">and How Does It Work?</text>
+  <rect x="810" y="198" width="300" height="5" rx="2.5" fill="url(#g2d)"/>
   <!-- Subheading -->
-  <text x="960" y="240" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="22" fill="#64748B">Understanding the Metadata-Driven Architecture Connecting Talend Studio, Job Server,</text>
-  <text x="960" y="272" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="22" fill="#64748B">Talend Administration Center, Repository, and Data Inventory.</text>
-  <!-- Accent bar -->
-  <rect x="860" y="295" width="200" height="4" rx="2" fill="url(#accent2)"/>
-  <!-- Architecture Diagram: Central Hub and Spoke -->
-  <!-- Central metadata hub -->
-  <circle cx="960" cy="580" r="90" fill="#3B82F6" opacity="0.1" stroke="#3B82F6" stroke-width="2"/>
-  <circle cx="960" cy="580" r="65" fill="white" stroke="#3B82F6" stroke-width="2"/>
-  <!-- Metadata icon in center -->
-  <g transform="translate(930,550)">
-    <rect x="0" y="0" width="60" height="45" rx="6" fill="#3B82F6" opacity="0.2"/>
-    <rect x="5" y="8" width="50" height="3" rx="1.5" fill="#3B82F6"/>
-    <rect x="5" y="16" width="35" height="3" rx="1.5" fill="#3B82F6" opacity="0.6"/>
-    <rect x="5" y="24" width="50" height="3" rx="1.5" fill="#3B82F6"/>
-    <rect x="5" y="32" width="25" height="3" rx="1.5" fill="#3B82F6" opacity="0.6"/>
-  </g>
-  <text x="960" y="618" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="13" fill="#1E40AF">METADATA</text>
-  <!-- Talend Studio node -->
-  <g transform="translate(380,420)">
-    <rect x="0" y="0" width="200" height="100" rx="14" fill="white" stroke="#6366F1" stroke-width="2"/>
-    <rect x="15" y="15" width="40" height="40" rx="8" fill="#6366F1" opacity="0.15"/>
-    <!-- Code/IDE icon -->
-    <text x="25" y="42" font-family="monospace" font-weight="700" font-size="18" fill="#6366F1">&lt;/&gt;</text>
-    <text x="70" y="38" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="15" fill="#1E1B4B">Talend Studio</text>
-    <text x="70" y="58" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="12" fill="#94A3B8">Design &amp; Build Jobs</text>
-  </g>
-  <!-- Job Server node -->
-  <g transform="translate(380,660)">
-    <rect x="0" y="0" width="200" height="100" rx="14" fill="white" stroke="#06B6D4" stroke-width="2"/>
-    <rect x="15" y="15" width="40" height="40" rx="8" fill="#06B6D4" opacity="0.15"/>
-    <!-- Server icon -->
-    <rect x="22" y="22" width="26" height="8" rx="2" fill="#06B6D4"/>
-    <rect x="22" y="33" width="26" height="8" rx="2" fill="#06B6D4"/>
-    <rect x="22" y="44" width="26" height="8" rx="2" fill="#06B6D4" opacity="0.5"/>
-    <text x="70" y="38" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="15" fill="#1E1B4B">Job Server</text>
-    <text x="70" y="58" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="12" fill="#94A3B8">Execute Pipelines</text>
-  </g>
-  <!-- TAC node -->
-  <g transform="translate(1340,420)">
-    <rect x="0" y="0" width="200" height="100" rx="14" fill="white" stroke="#EC4899" stroke-width="2"/>
-    <rect x="15" y="15" width="40" height="40" rx="8" fill="#EC4899" opacity="0.15"/>
-    <!-- Dashboard icon -->
-    <rect x="22" y="22" width="12" height="26" rx="2" fill="#EC4899"/>
-    <rect x="37" y="30" width="12" height="18" rx="2" fill="#EC4899" opacity="0.7"/>
-    <text x="70" y="38" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="15" fill="#1E1B4B">Admin Center</text>
-    <text x="70" y="58" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="12" fill="#94A3B8">Monitor &amp; Manage</text>
-  </g>
-  <!-- Repository node -->
-  <g transform="translate(1340,660)">
-    <rect x="0" y="0" width="200" height="100" rx="14" fill="white" stroke="#10B981" stroke-width="2"/>
-    <rect x="15" y="15" width="40" height="40" rx="8" fill="#10B981" opacity="0.15"/>
-    <!-- Folder icon -->
-    <path d="M22,28 L22,48 L48,48 L48,32 L38,32 L35,28 Z" fill="#10B981"/>
-    <text x="70" y="38" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="15" fill="#1E1B4B">Repository</text>
-    <text x="70" y="58" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="12" fill="#94A3B8">Version Control</text>
-  </g>
-  <!-- Data Inventory node (top) -->
-  <g transform="translate(860,340)">
-    <rect x="0" y="0" width="200" height="70" rx="14" fill="white" stroke="#F59E0B" stroke-width="2"/>
-    <rect x="15" y="12" width="35" height="35" rx="8" fill="#F59E0B" opacity="0.15"/>
-    <!-- Search/Inventory icon -->
-    <circle cx="30" cy="27" r="10" fill="none" stroke="#F59E0B" stroke-width="2.5"/>
-    <line x1="37" y1="34" x2="44" y2="41" stroke="#F59E0B" stroke-width="2.5" stroke-linecap="round"/>
-    <text x="60" y="30" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="15" fill="#1E1B4B">Data Inventory</text>
-    <text x="60" y="48" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="12" fill="#94A3B8">Discover &amp; Catalog</text>
-  </g>
-  <!-- Connection lines (curved) -->
-  <g stroke="#94A3B8" stroke-width="2" fill="none" opacity="0.35">
-    <path d="M580,470 Q770,500 895,560"/>
-    <path d="M580,710 Q770,680 895,600"/>
-    <path d="M1340,470 Q1150,500 1025,560"/>
-    <path d="M1340,710 Q1150,680 1025,600"/>
-    <path d="M960,410 L960,490"/>
-  </g>
-  <!-- Arrow dots at connection points -->
-  <g fill="#3B82F6">
-    <circle cx="895" cy="560" r="5"/><circle cx="895" cy="600" r="5"/>
-    <circle cx="1025" cy="560" r="5"/><circle cx="1025" cy="600" r="5"/>
-    <circle cx="960" cy="490" r="5"/>
-  </g>
-  <!-- Qlik context badge -->
-  <g transform="translate(760,850)">
-    <rect x="0" y="0" width="400" height="50" rx="25" fill="#6366F1" opacity="0.08" stroke="#6366F1" stroke-width="1.5"/>
-    <text x="200" y="31" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="16" fill="#4338CA">Powered by Qlik Cloud Platform</text>
-  </g>
+  <text x="960" y="248" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="24" fill="#64748B">Understanding the Metadata-Driven Architecture Connecting Talend Studio,</text>
+  <text x="960" y="282" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="24" fill="#64748B">Job Server, Talend Administration Center, Repository, and Data Inventory.</text>
   <!-- Company branding -->
-  <text x="960" y="970" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" fill="#3B82F6" letter-spacing="2">THINK FUTURE TECHNOLOGIES</text>
-  <!-- Bottom line -->
-  <rect x="0" y="1070" width="1920" height="10" fill="url(#accent2)"/>
-  <!-- Corner accents -->
-  <path d="M0,0 L60,0 L0,60 Z" fill="#3B82F6" opacity="0.1"/>
-  <path d="M1920,1080 L1860,1080 L1920,1020 Z" fill="#8B5CF6" opacity="0.1"/>
+  <text x="960" y="1010" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="24" fill="#2563EB" letter-spacing="3">THINK FUTURE TECHNOLOGIES</text>
+  <rect x="0" y="1068" width="1920" height="12" fill="url(#g2d)"/>
+  <path d="M0,0 L90,0 L0,90 Z" fill="#2563EB" opacity="0.1"/>
+  <path d="M1920,1080 L1830,1080 L1920,990 Z" fill="#EC4899" opacity="0.1"/>
 </svg>

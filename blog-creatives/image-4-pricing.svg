@@ -1,136 +1,107 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
   <defs>
     <linearGradient id="bg4" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#FFFBF5"/>
-      <stop offset="100%" stop-color="#FFF7ED"/>
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="50%" stop-color="#FFF7ED"/>
+      <stop offset="100%" stop-color="#FDF2F8"/>
     </linearGradient>
-    <linearGradient id="accent4" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="g4a" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#EF4444"/>
+    </linearGradient>
+    <linearGradient id="g4b" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7C3AED"/>
       <stop offset="100%" stop-color="#EC4899"/>
+    </linearGradient>
+    <linearGradient id="g4c" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="30%" stop-color="#EF4444"/>
+      <stop offset="60%" stop-color="#EC4899"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="g4d" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#2563EB"/>
     </linearGradient>
   </defs>
   <rect width="1920" height="1080" fill="url(#bg4)"/>
-  <circle cx="1800" cy="150" r="130" fill="#F59E0B" opacity="0.06"/>
-  <circle cx="120" cy="900" r="150" fill="#EC4899" opacity="0.05"/>
+  <circle cx="1800" cy="150" r="220" fill="#F59E0B" opacity="0.07"/>
+  <circle cx="120" cy="900" r="240" fill="#EC4899" opacity="0.06"/>
+  <circle cx="200" cy="200" r="180" fill="#7C3AED" opacity="0.05"/>
+  <circle cx="1700" cy="880" r="200" fill="#06B6D4" opacity="0.05"/>
+  <!-- Large dollar/coin icons scattered -->
+  <g transform="translate(150,350)">
+    <circle cx="50" cy="50" r="48" fill="url(#g4a)"/>
+    <text x="50" y="62" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="40" fill="white">$</text>
+  </g>
+  <g transform="translate(1680,320)">
+    <circle cx="45" cy="45" r="42" fill="url(#g4b)"/>
+    <text x="45" y="57" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="36" fill="white">$</text>
+  </g>
+  <!-- Price tag icon left -->
+  <g transform="translate(120,580)">
+    <path d="M5,40 L40,5 L80,5 L80,45 L45,80 Z" fill="#06B6D4" opacity="0.75"/>
+    <circle cx="65" cy="20" r="8" fill="white" opacity="0.8"/>
+  </g>
+  <!-- Stacked coins right -->
+  <g transform="translate(1620,560)">
+    <ellipse cx="40" cy="65" rx="38" ry="10" fill="#F59E0B" opacity="0.5"/>
+    <rect x="2" y="45" width="76" height="20" fill="#F59E0B" opacity="0.45"/>
+    <ellipse cx="40" cy="45" rx="38" ry="10" fill="#F59E0B" opacity="0.7"/>
+    <rect x="2" y="25" width="76" height="20" fill="#F59E0B" opacity="0.6"/>
+    <ellipse cx="40" cy="25" rx="38" ry="10" fill="#F59E0B" opacity="0.85"/>
+    <rect x="2" y="5" width="76" height="20" fill="#F59E0B" opacity="0.75"/>
+    <ellipse cx="40" cy="5" rx="38" ry="10" fill="#F59E0B"/>
+  </g>
+  <!-- Bar chart bottom-left -->
+  <g transform="translate(250,730)">
+    <rect x="0" y="55" width="30" height="60" rx="6" fill="#06B6D4"/>
+    <rect x="40" y="30" width="30" height="85" rx="6" fill="#7C3AED"/>
+    <rect x="80" y="10" width="30" height="105" rx="6" fill="#EC4899"/>
+    <rect x="120" y="40" width="30" height="75" rx="6" fill="#F59E0B"/>
+  </g>
+  <!-- Calculator icon right -->
+  <g transform="translate(1600,730)">
+    <rect x="0" y="0" width="70" height="90" rx="10" fill="#7C3AED" opacity="0.8"/>
+    <rect x="8" y="8" width="54" height="22" rx="4" fill="white" opacity="0.3"/>
+    <circle cx="18" cy="45" r="6" fill="white" opacity="0.5"/>
+    <circle cx="35" cy="45" r="6" fill="white" opacity="0.5"/>
+    <circle cx="52" cy="45" r="6" fill="white" opacity="0.5"/>
+    <circle cx="18" cy="63" r="6" fill="white" opacity="0.5"/>
+    <circle cx="35" cy="63" r="6" fill="white" opacity="0.5"/>
+    <circle cx="52" cy="63" r="6" fill="white" opacity="0.5"/>
+    <circle cx="18" cy="78" r="6" fill="white" opacity="0.5"/>
+    <rect x="29" y="72" width="29" height="12" rx="4" fill="#F59E0B" opacity="0.8"/>
+  </g>
+  <!-- Floating colorful accents -->
+  <circle cx="400" cy="250" r="14" fill="#EC4899" opacity="0.4"/>
+  <circle cx="460" cy="180" r="9" fill="#06B6D4" opacity="0.35"/>
+  <circle cx="1500" cy="200" r="12" fill="#10B981" opacity="0.35"/>
+  <rect x="500" y="850" width="25" height="25" rx="4" fill="#7C3AED" opacity="0.2" transform="rotate(45,512,862)"/>
+  <rect x="1400" y="870" width="22" height="22" rx="3" fill="#F59E0B" opacity="0.25" transform="rotate(45,1411,881)"/>
+  <rect x="350" cy="650" y="640" width="20" height="20" rx="3" fill="#EC4899" opacity="0.25" transform="rotate(45,360,650)"/>
+  <!-- Upward trend arrow -->
+  <g transform="translate(300,550)">
+    <polyline points="0,60 30,40 60,50 100,15" fill="none" stroke="#10B981" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+    <polygon points="92,8 106,8 106,22" fill="#10B981" opacity="0.6"/>
+  </g>
+  <!-- Pie slices top-right -->
+  <g transform="translate(1500,130)">
+    <circle cx="40" cy="40" r="35" fill="#06B6D4" opacity="0.7"/>
+    <path d="M40,40 L40,5 A35,35 0 0,1 72,56 Z" fill="#EC4899" opacity="0.75"/>
+    <path d="M40,40 L72,56 A35,35 0 0,1 22,70 Z" fill="#F59E0B" opacity="0.75"/>
+    <circle cx="40" cy="40" r="12" fill="white" opacity="0.85"/>
+  </g>
   <!-- Heading -->
-  <text x="960" y="110" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="52" fill="#1E1B4B" letter-spacing="-1">Talend Data Fabric Pricing in 2026:</text>
-  <text x="960" y="175" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="52" fill="#1E1B4B" letter-spacing="-1">Editions, Costs, and TCO</text>
-  <text x="960" y="230" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="21" fill="#64748B">Compare Starter, Standard, Premium, and Enterprise Plans, Usage-Based Pricing,</text>
-  <text x="960" y="260" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="21" fill="#64748B">Real Contract Benchmarks, and Implementation Costs.</text>
-  <rect x="860" y="285" width="200" height="4" rx="2" fill="url(#accent4)"/>
-  <!-- 4 Pricing cards -->
-  <!-- Starter -->
-  <g transform="translate(140,340)">
-    <rect x="0" y="0" width="380" height="400" rx="20" fill="white" stroke="#E2E8F0" stroke-width="1.5"/>
-    <rect x="0" y="0" width="380" height="80" rx="20" fill="#06B6D4" opacity="0.08"/>
-    <rect x="0" y="40" width="380" height="40" fill="#06B6D4" opacity="0.08"/>
-    <text x="190" y="52" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="24" fill="#0891B2">Starter</text>
-    <!-- Price tag icon -->
-    <g transform="translate(150,100)">
-      <circle cx="40" cy="40" r="35" fill="#06B6D4" opacity="0.1"/>
-      <text x="40" y="38" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="22" fill="#0891B2">$</text>
-      <text x="40" y="58" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="11" fill="#0891B2">per month</text>
-    </g>
-    <!-- Feature list -->
-    <g transform="translate(40,195)">
-      <circle cx="8" cy="8" r="6" fill="#06B6D4" opacity="0.3"/><polyline points="4,8 7,11 12,5" fill="none" stroke="#06B6D4" stroke-width="1.5"/>
-      <text x="22" y="12" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">Basic connectors</text>
-      <circle cx="8" cy="38" r="6" fill="#06B6D4" opacity="0.3"/><polyline points="4,38 7,41 12,35" fill="none" stroke="#06B6D4" stroke-width="1.5"/>
-      <text x="22" y="42" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">ETL pipelines</text>
-      <circle cx="8" cy="68" r="6" fill="#06B6D4" opacity="0.3"/><polyline points="4,68 7,71 12,65" fill="none" stroke="#06B6D4" stroke-width="1.5"/>
-      <text x="22" y="72" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">Standard support</text>
-      <circle cx="8" cy="98" r="6" fill="#E2E8F0"/><line x1="4" y1="98" x2="12" y2="98" stroke="#CBD5E1" stroke-width="1.5"/>
-      <text x="22" y="102" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#CBD5E1">Advanced governance</text>
-    </g>
-    <!-- Tier bar -->
-    <rect x="40" y="340" width="300" height="8" rx="4" fill="#E2E8F0"/>
-    <rect x="40" y="340" width="75" height="8" rx="4" fill="#06B6D4"/>
-  </g>
-  <!-- Standard -->
-  <g transform="translate(560,340)">
-    <rect x="0" y="0" width="380" height="400" rx="20" fill="white" stroke="#E2E8F0" stroke-width="1.5"/>
-    <rect x="0" y="0" width="380" height="80" rx="20" fill="#3B82F6" opacity="0.08"/>
-    <rect x="0" y="40" width="380" height="40" fill="#3B82F6" opacity="0.08"/>
-    <text x="190" y="52" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="24" fill="#2563EB">Standard</text>
-    <g transform="translate(150,100)">
-      <circle cx="40" cy="40" r="35" fill="#3B82F6" opacity="0.1"/>
-      <text x="40" y="38" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="22" fill="#2563EB">$$</text>
-      <text x="40" y="58" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="11" fill="#2563EB">per month</text>
-    </g>
-    <g transform="translate(40,195)">
-      <circle cx="8" cy="8" r="6" fill="#3B82F6" opacity="0.3"/><polyline points="4,8 7,11 12,5" fill="none" stroke="#3B82F6" stroke-width="1.5"/>
-      <text x="22" y="12" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">Extended connectors</text>
-      <circle cx="8" cy="38" r="6" fill="#3B82F6" opacity="0.3"/><polyline points="4,38 7,41 12,35" fill="none" stroke="#3B82F6" stroke-width="1.5"/>
-      <text x="22" y="42" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">ETL + ELT pipelines</text>
-      <circle cx="8" cy="68" r="6" fill="#3B82F6" opacity="0.3"/><polyline points="4,68 7,71 12,65" fill="none" stroke="#3B82F6" stroke-width="1.5"/>
-      <text x="22" y="72" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">Data quality basic</text>
-      <circle cx="8" cy="98" r="6" fill="#3B82F6" opacity="0.3"/><polyline points="4,98 7,101 12,95" fill="none" stroke="#3B82F6" stroke-width="1.5"/>
-      <text x="22" y="102" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">Priority support</text>
-    </g>
-    <rect x="40" y="340" width="300" height="8" rx="4" fill="#E2E8F0"/>
-    <rect x="40" y="340" width="150" height="8" rx="4" fill="#3B82F6"/>
-  </g>
-  <!-- Premium (highlighted) -->
-  <g transform="translate(980,320)">
-    <rect x="0" y="0" width="380" height="440" rx="20" fill="white" stroke="#8B5CF6" stroke-width="2.5"/>
-    <rect x="0" y="0" width="380" height="80" rx="20" fill="#8B5CF6" opacity="0.12"/>
-    <rect x="0" y="40" width="380" height="40" fill="#8B5CF6" opacity="0.12"/>
-    <rect x="130" y="-14" width="120" height="28" rx="14" fill="#8B5CF6"/>
-    <text x="190" y="6" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="12" fill="white">MOST POPULAR</text>
-    <text x="190" y="52" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="24" fill="#7C3AED">Premium</text>
-    <g transform="translate(150,100)">
-      <circle cx="40" cy="40" r="35" fill="#8B5CF6" opacity="0.1"/>
-      <text x="40" y="38" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="22" fill="#7C3AED">$$$</text>
-      <text x="40" y="58" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="11" fill="#7C3AED">per month</text>
-    </g>
-    <g transform="translate(40,195)">
-      <circle cx="8" cy="8" r="6" fill="#8B5CF6" opacity="0.3"/><polyline points="4,8 7,11 12,5" fill="none" stroke="#8B5CF6" stroke-width="1.5"/>
-      <text x="22" y="12" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">All connectors</text>
-      <circle cx="8" cy="38" r="6" fill="#8B5CF6" opacity="0.3"/><polyline points="4,38 7,41 12,35" fill="none" stroke="#8B5CF6" stroke-width="1.5"/>
-      <text x="22" y="42" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">Advanced quality + Trust Score</text>
-      <circle cx="8" cy="68" r="6" fill="#8B5CF6" opacity="0.3"/><polyline points="4,68 7,71 12,65" fill="none" stroke="#8B5CF6" stroke-width="1.5"/>
-      <text x="22" y="72" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">Full governance suite</text>
-      <circle cx="8" cy="98" r="6" fill="#8B5CF6" opacity="0.3"/><polyline points="4,98 7,101 12,95" fill="none" stroke="#8B5CF6" stroke-width="1.5"/>
-      <text x="22" y="102" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">Self-service data prep</text>
-      <circle cx="8" cy="128" r="6" fill="#8B5CF6" opacity="0.3"/><polyline points="4,128 7,131 12,125" fill="none" stroke="#8B5CF6" stroke-width="1.5"/>
-      <text x="22" y="132" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">24/7 premium support</text>
-    </g>
-    <rect x="40" y="380" width="300" height="8" rx="4" fill="#E2E8F0"/>
-    <rect x="40" y="380" width="225" height="8" rx="4" fill="#8B5CF6"/>
-  </g>
-  <!-- Enterprise -->
-  <g transform="translate(1400,340)">
-    <rect x="0" y="0" width="380" height="400" rx="20" fill="white" stroke="#E2E8F0" stroke-width="1.5"/>
-    <rect x="0" y="0" width="380" height="80" rx="20" fill="#F59E0B" opacity="0.08"/>
-    <rect x="0" y="40" width="380" height="40" fill="#F59E0B" opacity="0.08"/>
-    <text x="190" y="52" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="24" fill="#D97706">Enterprise</text>
-    <g transform="translate(150,100)">
-      <circle cx="40" cy="40" r="35" fill="#F59E0B" opacity="0.1"/>
-      <text x="40" y="45" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="16" fill="#D97706">Custom</text>
-    </g>
-    <g transform="translate(40,195)">
-      <circle cx="8" cy="8" r="6" fill="#F59E0B" opacity="0.3"/><polyline points="4,8 7,11 12,5" fill="none" stroke="#F59E0B" stroke-width="1.5"/>
-      <text x="22" y="12" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">Unlimited connectors</text>
-      <circle cx="8" cy="38" r="6" fill="#F59E0B" opacity="0.3"/><polyline points="4,38 7,41 12,35" fill="none" stroke="#F59E0B" stroke-width="1.5"/>
-      <text x="22" y="42" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">Full platform access</text>
-      <circle cx="8" cy="68" r="6" fill="#F59E0B" opacity="0.3"/><polyline points="4,68 7,71 12,65" fill="none" stroke="#F59E0B" stroke-width="1.5"/>
-      <text x="22" y="72" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">Dedicated account team</text>
-      <circle cx="8" cy="98" r="6" fill="#F59E0B" opacity="0.3"/><polyline points="4,98 7,101 12,95" fill="none" stroke="#F59E0B" stroke-width="1.5"/>
-      <text x="22" y="102" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">Custom SLA</text>
-    </g>
-    <rect x="40" y="340" width="300" height="8" rx="4" fill="#E2E8F0"/>
-    <rect x="40" y="340" width="300" height="8" rx="4" fill="#F59E0B"/>
-  </g>
-  <!-- TCO callout -->
-  <g transform="translate(560,810)">
-    <rect x="0" y="0" width="800" height="70" rx="16" fill="white" stroke="#E2E8F0" stroke-width="1.5"/>
-    <!-- Dollar/cost icon -->
-    <circle cx="50" cy="35" r="22" fill="#F59E0B" opacity="0.12"/>
-    <text x="50" y="42" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="22" fill="#D97706">$</text>
-    <text x="90" y="30" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="16" fill="#1E1B4B">Total Cost of Ownership</text>
-    <text x="90" y="52" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="13" fill="#64748B">Licensing + Infrastructure + Implementation + Training + Ongoing Maintenance</text>
-  </g>
+  <text x="960" y="420" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="54" fill="#1E1B4B" letter-spacing="-1">Talend Data Fabric Pricing in 2026:</text>
+  <text x="960" y="492" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="54" fill="#1E1B4B" letter-spacing="-1">Editions, Costs, and TCO</text>
+  <rect x="810" y="518" width="300" height="5" rx="2.5" fill="url(#g4c)"/>
+  <!-- Subheading -->
+  <text x="960" y="572" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="26" fill="#475569">Compare Starter, Standard, Premium, and Enterprise Plans, Usage-Based Pricing,</text>
+  <text x="960" y="608" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="26" fill="#475569">Real Contract Benchmarks, and Implementation Costs.</text>
   <!-- Company branding -->
-  <text x="960" y="960" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" fill="#F59E0B" letter-spacing="2">THINK FUTURE TECHNOLOGIES</text>
-  <rect x="0" y="1070" width="1920" height="10" fill="url(#accent4)"/>
+  <text x="960" y="980" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="24" fill="#F59E0B" letter-spacing="3">THINK FUTURE TECHNOLOGIES</text>
+  <rect x="0" y="1068" width="1920" height="12" fill="url(#g4c)"/>
+  <path d="M0,0 L90,0 L0,90 Z" fill="#F59E0B" opacity="0.12"/>
+  <path d="M1920,1080 L1830,1080 L1920,990 Z" fill="#EC4899" opacity="0.1"/>
 </svg>

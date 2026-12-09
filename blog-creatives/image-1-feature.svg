@@ -1,125 +1,125 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
   <defs>
     <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#F8FAFF"/>
-      <stop offset="100%" stop-color="#EEF2FF"/>
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="50%" stop-color="#F0EDFF"/>
+      <stop offset="100%" stop-color="#E0F7FA"/>
     </linearGradient>
-    <linearGradient id="accent1" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="g1a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="g1b" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EC4899"/>
+      <stop offset="100%" stop-color="#F97316"/>
+    </linearGradient>
+    <linearGradient id="g1c" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="g1d" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#6366F1"/>
-      <stop offset="100%" stop-color="#8B5CF6"/>
+      <stop offset="50%" stop-color="#EC4899"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
     </linearGradient>
   </defs>
-  <!-- Background -->
   <rect width="1920" height="1080" fill="url(#bg1)"/>
-  <!-- Decorative circles -->
-  <circle cx="150" cy="150" r="120" fill="#6366F1" opacity="0.08"/>
-  <circle cx="1800" cy="900" r="180" fill="#8B5CF6" opacity="0.07"/>
-  <circle cx="1700" cy="200" r="80" fill="#EC4899" opacity="0.08"/>
-  <circle cx="300" cy="850" r="100" fill="#06B6D4" opacity="0.08"/>
-  <!-- Decorative dots pattern -->
-  <g opacity="0.12" fill="#6366F1">
-    <circle cx="1500" cy="100" r="4"/><circle cx="1530" cy="100" r="4"/><circle cx="1560" cy="100" r="4"/><circle cx="1590" cy="100" r="4"/>
-    <circle cx="1500" cy="130" r="4"/><circle cx="1530" cy="130" r="4"/><circle cx="1560" cy="130" r="4"/><circle cx="1590" cy="130" r="4"/>
-    <circle cx="1500" cy="160" r="4"/><circle cx="1530" cy="160" r="4"/><circle cx="1560" cy="160" r="4"/><circle cx="1590" cy="160" r="4"/>
+  <!-- Big colorful blobs -->
+  <circle cx="120" cy="120" r="200" fill="#7C3AED" opacity="0.1"/>
+  <circle cx="1820" cy="180" r="250" fill="#EC4899" opacity="0.08"/>
+  <circle cx="1750" cy="900" r="300" fill="#06B6D4" opacity="0.08"/>
+  <circle cx="200" cy="950" r="220" fill="#F59E0B" opacity="0.07"/>
+  <circle cx="960" cy="1050" r="200" fill="#10B981" opacity="0.06"/>
+  <!-- Vibrant floating shapes -->
+  <!-- Large database -->
+  <g transform="translate(180,320)">
+    <ellipse cx="65" cy="22" rx="60" ry="20" fill="url(#g1a)"/>
+    <rect x="5" y="22" width="120" height="90" fill="url(#g1a)" opacity="0.85"/>
+    <ellipse cx="65" cy="112" rx="60" ry="20" fill="#818CF8"/>
+    <ellipse cx="65" cy="66" rx="60" ry="20" fill="none" stroke="white" stroke-width="2" opacity="0.5"/>
+    <ellipse cx="65" cy="22" rx="60" ry="20" fill="none" stroke="white" stroke-width="2" opacity="0.5"/>
   </g>
-  <!-- Data flow lines -->
-  <g stroke="#6366F1" stroke-width="2" fill="none" opacity="0.15">
-    <path d="M0,400 Q200,350 400,400 T800,400"/>
-    <path d="M1120,680 Q1320,630 1520,680 T1920,680"/>
+  <!-- Cloud -->
+  <g transform="translate(100,580)">
+    <path d="M40,85 Q5,85 5,58 Q5,32 32,28 Q36,2 65,2 Q94,2 96,28 Q125,28 125,55 Q125,85 96,85 Z" fill="url(#g1c)"/>
+    <path d="M40,85 Q5,85 5,58 Q5,32 32,28 Q36,2 65,2 Q94,2 96,28 Q125,28 125,55 Q125,85 96,85 Z" fill="none" stroke="white" stroke-width="2" opacity="0.4"/>
   </g>
-  <!-- Central icon cluster: Database + Gears + Cloud + Connections -->
-  <!-- Database icon -->
-  <g transform="translate(760,180)">
-    <ellipse cx="50" cy="15" rx="45" ry="15" fill="#6366F1" opacity="0.9"/>
-    <rect x="5" y="15" width="90" height="60" fill="#6366F1" opacity="0.85"/>
-    <ellipse cx="50" cy="75" rx="45" ry="15" fill="#818CF8"/>
-    <ellipse cx="50" cy="45" rx="45" ry="15" fill="none" stroke="#C7D2FE" stroke-width="1.5"/>
-    <ellipse cx="50" cy="15" rx="45" ry="15" fill="none" stroke="#C7D2FE" stroke-width="1.5"/>
-  </g>
-  <!-- Cloud icon -->
-  <g transform="translate(1050,200)">
-    <path d="M30,60 Q5,60 5,42 Q5,25 25,22 Q28,5 48,5 Q68,5 70,22 Q90,22 90,40 Q90,60 70,60 Z" fill="#06B6D4" opacity="0.85"/>
-    <path d="M30,60 Q5,60 5,42 Q5,25 25,22 Q28,5 48,5 Q68,5 70,22 Q90,22 90,40 Q90,60 70,60 Z" fill="none" stroke="#67E8F9" stroke-width="1.5"/>
-  </g>
-  <!-- Gear icon -->
-  <g transform="translate(680,220)">
-    <circle cx="30" cy="30" r="18" fill="#EC4899" opacity="0.85"/>
-    <circle cx="30" cy="30" r="8" fill="#FDF2F8"/>
-    <g stroke="#EC4899" stroke-width="4" opacity="0.85">
-      <line x1="30" y1="5" x2="30" y2="15"/>
-      <line x1="30" y1="45" x2="30" y2="55"/>
-      <line x1="5" y1="30" x2="15" y2="30"/>
-      <line x1="45" y1="30" x2="55" y2="30"/>
+  <!-- Large gear top-right -->
+  <g transform="translate(1550,250)">
+    <circle cx="55" cy="55" r="42" fill="url(#g1b)"/>
+    <circle cx="55" cy="55" r="18" fill="white" opacity="0.9"/>
+    <g stroke="url(#g1b)" stroke-width="10" opacity="0.85">
+      <line x1="55" y1="2" x2="55" y2="22"/><line x1="55" y1="88" x2="55" y2="108"/>
+      <line x1="2" y1="55" x2="22" y2="55"/><line x1="88" y1="55" x2="108" y2="55"/>
+    </g>
+    <g stroke="#EC4899" stroke-width="8" opacity="0.6">
+      <line x1="18" y1="18" x2="32" y2="32"/><line x1="78" y1="78" x2="92" y2="92"/>
+      <line x1="92" y1="18" x2="78" y2="32"/><line x1="32" y1="78" x2="18" y2="92"/>
     </g>
   </g>
-  <!-- Shield/Governance icon -->
-  <g transform="translate(1170,220)">
-    <path d="M25,5 L45,15 L45,35 Q45,55 25,60 Q5,55 5,35 L5,15 Z" fill="#10B981" opacity="0.85"/>
-    <polyline points="15,32 22,40 37,24" fill="none" stroke="#ECFDF5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Shield -->
+  <g transform="translate(1600,550)">
+    <path d="M45,0 L85,18 L85,55 Q85,90 45,100 Q5,90 5,55 L5,18 Z" fill="url(#g1c)"/>
+    <polyline points="25,50 40,67 68,38" fill="none" stroke="white" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
-  <!-- Connection lines between icons -->
-  <g stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="6,4" opacity="0.3">
-    <line x1="735" y1="250" x2="770" y2="240"/>
-    <line x1="850" y1="230" x2="1050" y2="235"/>
-    <line x1="1140" y1="240" x2="1170" y2="245"/>
+  <!-- Colorful bar chart bottom-left -->
+  <g transform="translate(260,750)">
+    <rect x="0" y="50" width="28" height="65" rx="6" fill="#F59E0B"/>
+    <rect x="38" y="25" width="28" height="90" rx="6" fill="#EC4899"/>
+    <rect x="76" y="0" width="28" height="115" rx="6" fill="#7C3AED"/>
+    <rect x="114" y="35" width="28" height="80" rx="6" fill="#06B6D4"/>
+    <rect x="152" y="15" width="28" height="100" rx="6" fill="#10B981"/>
   </g>
-  <!-- Main Heading -->
-  <text x="960" y="420" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="56" fill="#1E1B4B" letter-spacing="-1">Talend Data Fabric in 2026: A Complete Guide</text>
-  <text x="960" y="490" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="56" fill="#1E1B4B" letter-spacing="-1">to Unified Data Management</text>
+  <!-- Pie chart top-left -->
+  <g transform="translate(380,140)">
+    <circle cx="40" cy="40" r="38" fill="#F59E0B" opacity="0.85"/>
+    <path d="M40,40 L40,2 A38,38 0 0,1 73,58 Z" fill="#EC4899" opacity="0.9"/>
+    <path d="M40,40 L73,58 A38,38 0 0,1 20,72 Z" fill="#7C3AED" opacity="0.85"/>
+    <circle cx="40" cy="40" r="14" fill="white" opacity="0.9"/>
+  </g>
+  <!-- Colorful nodes/network right side -->
+  <g transform="translate(1680,750)">
+    <circle cx="0" cy="0" r="20" fill="#7C3AED" opacity="0.7"/>
+    <circle cx="80" cy="-40" r="14" fill="#EC4899" opacity="0.7"/>
+    <circle cx="70" cy="60" r="16" fill="#F59E0B" opacity="0.7"/>
+    <circle cx="-50" cy="50" r="12" fill="#06B6D4" opacity="0.7"/>
+    <line x1="0" y1="0" x2="80" y2="-40" stroke="#7C3AED" stroke-width="2.5" opacity="0.3"/>
+    <line x1="0" y1="0" x2="70" y2="60" stroke="#EC4899" stroke-width="2.5" opacity="0.3"/>
+    <line x1="0" y1="0" x2="-50" y2="50" stroke="#06B6D4" stroke-width="2.5" opacity="0.3"/>
+    <line x1="80" y1="-40" x2="70" y2="60" stroke="#F59E0B" stroke-width="2.5" opacity="0.3"/>
+  </g>
+  <!-- Pipeline flow bottom -->
+  <g transform="translate(700,870)">
+    <circle cx="0" cy="0" r="22" fill="#06B6D4" opacity="0.5"/>
+    <line x1="22" y1="0" x2="80" y2="0" stroke="#06B6D4" stroke-width="3" opacity="0.4"/>
+    <polygon points="80,-6 92,0 80,6" fill="#06B6D4" opacity="0.5"/>
+    <circle cx="110" cy="0" r="22" fill="#7C3AED" opacity="0.5"/>
+    <line x1="132" y1="0" x2="190" y2="0" stroke="#7C3AED" stroke-width="3" opacity="0.4"/>
+    <polygon points="190,-6 202,0 190,6" fill="#7C3AED" opacity="0.5"/>
+    <circle cx="220" cy="0" r="22" fill="#EC4899" opacity="0.5"/>
+    <line x1="242" y1="0" x2="300" y2="0" stroke="#EC4899" stroke-width="3" opacity="0.4"/>
+    <polygon points="300,-6 312,0 300,6" fill="#EC4899" opacity="0.5"/>
+    <circle cx="330" cy="0" r="22" fill="#10B981" opacity="0.5"/>
+  </g>
+  <!-- Floating diamonds -->
+  <rect x="1400" y="130" width="40" height="40" rx="6" fill="#F59E0B" opacity="0.35" transform="rotate(45,1420,150)"/>
+  <rect x="440" y="750" width="30" height="30" rx="4" fill="#7C3AED" opacity="0.25" transform="rotate(45,455,765)"/>
+  <rect x="1300" y="850" width="35" height="35" rx="5" fill="#EC4899" opacity="0.2" transform="rotate(45,1317,867)"/>
+  <!-- Heading -->
+  <text x="960" y="440" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="58" fill="#1E1B4B" letter-spacing="-1">Talend Data Fabric in 2026: A Complete Guide</text>
+  <text x="960" y="515" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="58" fill="#1E1B4B" letter-spacing="-1">to Unified Data Management</text>
+  <!-- Gradient accent bar -->
+  <rect x="810" y="545" width="300" height="5" rx="2.5" fill="url(#g1d)"/>
   <!-- Subheading -->
-  <text x="960" y="560" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="26" fill="#475569" letter-spacing="0.3">Explore Talend's Architecture, Data Integration, Quality, Governance,</text>
-  <text x="960" y="596" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="26" fill="#475569" letter-spacing="0.3">Pricing, and Positioning in the Qlik Era.</text>
-  <!-- Decorative bar -->
-  <rect x="860" y="630" width="200" height="4" rx="2" fill="url(#accent1)"/>
-  <!-- Data nodes bottom decoration -->
-  <g transform="translate(300,720)">
-    <rect x="0" y="0" width="180" height="80" rx="12" fill="white" stroke="#E2E8F0" stroke-width="1.5"/>
-    <rect x="15" y="15" width="40" height="40" rx="8" fill="#6366F1" opacity="0.15"/>
-    <rect x="23" y="23" width="24" height="24" rx="4" fill="#6366F1"/>
-    <text x="70" y="35" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="14" fill="#334155">Integration</text>
-    <text x="70" y="55" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="12" fill="#94A3B8">ETL &amp; ELT</text>
-  </g>
-  <g transform="translate(560,720)">
-    <rect x="0" y="0" width="180" height="80" rx="12" fill="white" stroke="#E2E8F0" stroke-width="1.5"/>
-    <rect x="15" y="15" width="40" height="40" rx="8" fill="#06B6D4" opacity="0.15"/>
-    <circle cx="35" cy="35" r="12" fill="#06B6D4"/>
-    <text x="70" y="35" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="14" fill="#334155">Quality</text>
-    <text x="70" y="55" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="12" fill="#94A3B8">Trust Score</text>
-  </g>
-  <g transform="translate(820,720)">
-    <rect x="0" y="0" width="180" height="80" rx="12" fill="white" stroke="#E2E8F0" stroke-width="1.5"/>
-    <rect x="15" y="15" width="40" height="40" rx="8" fill="#EC4899" opacity="0.15"/>
-    <path d="M27,25 L43,25 L43,45 L27,45 Z" fill="#EC4899"/>
-    <text x="70" y="35" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="14" fill="#334155">Governance</text>
-    <text x="70" y="55" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="12" fill="#94A3B8">Compliance</text>
-  </g>
-  <g transform="translate(1080,720)">
-    <rect x="0" y="0" width="180" height="80" rx="12" fill="white" stroke="#E2E8F0" stroke-width="1.5"/>
-    <rect x="15" y="15" width="40" height="40" rx="8" fill="#F59E0B" opacity="0.15"/>
-    <path d="M28,42 L35,25 L42,42 Z" fill="#F59E0B"/>
-    <text x="70" y="35" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="14" fill="#334155">Architecture</text>
-    <text x="70" y="55" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="12" fill="#94A3B8">Metadata</text>
-  </g>
-  <g transform="translate(1340,720)">
-    <rect x="0" y="0" width="180" height="80" rx="12" fill="white" stroke="#E2E8F0" stroke-width="1.5"/>
-    <rect x="15" y="15" width="40" height="40" rx="8" fill="#10B981" opacity="0.15"/>
-    <path d="M25,35 Q35,20 45,35 Q35,50 25,35 Z" fill="#10B981"/>
-    <text x="70" y="35" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="14" fill="#334155">Pricing</text>
-    <text x="70" y="55" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="12" fill="#94A3B8">Plans &amp; TCO</text>
-  </g>
-  <!-- Connecting lines to cards -->
-  <g stroke="#CBD5E1" stroke-width="1" opacity="0.4">
-    <line x1="390" y1="700" x2="500" y2="660"/>
-    <line x1="650" y1="700" x2="700" y2="660"/>
-    <line x1="910" y1="700" x2="960" y2="660"/>
-    <line x1="1170" y1="700" x2="1200" y2="660"/>
-    <line x1="1430" y1="700" x2="1400" y2="660"/>
-  </g>
+  <text x="960" y="600" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="28" fill="#475569">Explore Talend's Architecture, Data Integration, Quality, Governance,</text>
+  <text x="960" y="640" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="28" fill="#475569">Pricing, and Positioning in the Qlik Era.</text>
   <!-- Company branding -->
-  <text x="960" y="920" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" fill="#6366F1" letter-spacing="2">THINK FUTURE TECHNOLOGIES</text>
-  <!-- Bottom accent line -->
-  <rect x="0" y="1070" width="1920" height="10" fill="url(#accent1)"/>
-  <!-- Corner accent shapes -->
-  <path d="M0,0 L80,0 L0,80 Z" fill="#6366F1" opacity="0.1"/>
-  <path d="M1920,1080 L1840,1080 L1920,1000 Z" fill="#8B5CF6" opacity="0.1"/>
+  <text x="960" y="980" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="24" fill="#7C3AED" letter-spacing="3">THINK FUTURE TECHNOLOGIES</text>
+  <!-- Bottom gradient bar -->
+  <rect x="0" y="1068" width="1920" height="12" fill="url(#g1d)"/>
+  <!-- Corner accents -->
+  <path d="M0,0 L100,0 L0,100 Z" fill="#7C3AED" opacity="0.12"/>
+  <path d="M1920,1080 L1820,1080 L1920,980 Z" fill="#EC4899" opacity="0.12"/>
+  <path d="M1920,0 L1920,80 L1840,0 Z" fill="#06B6D4" opacity="0.08"/>
+  <path d="M0,1080 L0,1000 L80,1080 Z" fill="#F59E0B" opacity="0.08"/>
 </svg>
