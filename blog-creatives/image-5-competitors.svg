@@ -1,118 +1,114 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
   <defs>
-    <linearGradient id="bg5" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="50%" stop-color="#FDF2F8"/>
-      <stop offset="100%" stop-color="#EEF2FF"/>
-    </linearGradient>
-    <linearGradient id="g5a" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#EC4899"/>
-      <stop offset="100%" stop-color="#7C3AED"/>
-    </linearGradient>
-    <linearGradient id="g5b" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#EC4899"/>
-      <stop offset="30%" stop-color="#7C3AED"/>
-      <stop offset="60%" stop-color="#2563EB"/>
-      <stop offset="100%" stop-color="#06B6D4"/>
-    </linearGradient>
+    <linearGradient id="bg5" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="50%" stop-color="#FDF2F8"/><stop offset="100%" stop-color="#EEF2FF"/></linearGradient>
+    <linearGradient id="g5a" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#EC4899"/><stop offset="100%" stop-color="#7C3AED"/></linearGradient>
+    <linearGradient id="g5b" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#EC4899"/><stop offset="30%" stop-color="#7C3AED"/><stop offset="60%" stop-color="#2563EB"/><stop offset="100%" stop-color="#06B6D4"/></linearGradient>
+    <linearGradient id="g5c" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#06B6D4"/><stop offset="100%" stop-color="#0EA5E9"/></linearGradient>
+    <linearGradient id="g5d" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F59E0B"/><stop offset="100%" stop-color="#F97316"/></linearGradient>
   </defs>
   <rect width="1920" height="1080" fill="url(#bg5)"/>
-  <circle cx="1750" cy="180" r="220" fill="#EC4899" opacity="0.06"/>
-  <circle cx="170" cy="880" r="240" fill="#7C3AED" opacity="0.06"/>
-  <circle cx="1800" cy="900" r="200" fill="#06B6D4" opacity="0.05"/>
-  <circle cx="150" cy="200" r="180" fill="#F59E0B" opacity="0.06"/>
-  <!-- VS battle icons: swords/crossed -->
-  <g transform="translate(880,680)">
-    <line x1="0" y1="80" x2="80" y2="0" stroke="#7C3AED" stroke-width="6" stroke-linecap="round" opacity="0.4"/>
-    <line x1="80" y1="80" x2="0" y2="0" stroke="#EC4899" stroke-width="6" stroke-linecap="round" opacity="0.4"/>
-    <circle cx="40" cy="40" r="22" fill="white" stroke="url(#g5a)" stroke-width="3"/>
-    <text x="40" y="47" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="18" fill="#7C3AED">VS</text>
+  <circle cx="1780" cy="160" r="240" fill="#EC4899" opacity="0.05"/>
+  <circle cx="140" cy="880" r="260" fill="#7C3AED" opacity="0.05"/>
+  <circle cx="1800" cy="880" r="220" fill="#06B6D4" opacity="0.04"/>
+  <circle cx="140" cy="180" r="200" fill="#F59E0B" opacity="0.05"/>
+  <!-- === BIG PLATFORM SHAPES === -->
+  <!-- Talend purple cubes (left, BIG) -->
+  <g transform="translate(100,340)">
+    <rect x="0" y="25" width="100" height="100" rx="18" fill="#7C3AED" opacity="0.85"/>
+    <rect x="15" y="10" width="100" height="100" rx="18" fill="#8B5CF6" opacity="0.6"/>
+    <rect x="30" y="-5" width="100" height="100" rx="18" fill="#A78BFA" opacity="0.4"/>
   </g>
-  <!-- Platform logos as abstract colored shapes -->
-  <!-- Talend (purple cube) -->
-  <g transform="translate(200,400)">
-    <rect x="0" y="15" width="70" height="70" rx="12" fill="#7C3AED" opacity="0.85"/>
-    <rect x="10" y="5" width="70" height="70" rx="12" fill="#8B5CF6" opacity="0.65"/>
-    <rect x="20" y="-5" width="70" height="70" rx="12" fill="#A78BFA" opacity="0.5"/>
+  <!-- Informatica pink hexagon (left-bottom, BIG) -->
+  <g transform="translate(100,600)">
+    <polygon points="65,0 125,30 125,90 65,120 5,90 5,30" fill="url(#g5a)" opacity="0.8"/>
+    <polygon points="65,18 110,40 110,80 65,102 20,80 20,40" fill="#F472B6" opacity="0.4"/>
   </g>
-  <!-- Informatica (pink hexagon) -->
-  <g transform="translate(200,600)">
-    <polygon points="45,0 85,20 85,60 45,80 5,60 5,20" fill="#EC4899" opacity="0.8"/>
-    <polygon points="45,12 73,28 73,52 45,68 17,52 17,28" fill="#F472B6" opacity="0.5"/>
+  <!-- Fivetran cyan triangle (right, BIG) -->
+  <g transform="translate(1620,320)">
+    <polygon points="65,0 130,115 0,115" fill="url(#g5c)" opacity="0.8"/>
+    <polygon points="65,28 108,95 22,95" fill="#22D3EE" opacity="0.4"/>
   </g>
-  <!-- Fivetran (cyan triangle) -->
-  <g transform="translate(1600,400)">
-    <polygon points="45,0 90,80 0,80" fill="#06B6D4" opacity="0.8"/>
-    <polygon points="45,20 75,70 15,70" fill="#22D3EE" opacity="0.5"/>
+  <!-- Matillion orange diamond (right-bottom, BIG) -->
+  <g transform="translate(1620,580)">
+    <rect x="0" y="0" width="90" height="90" rx="12" fill="url(#g5d)" opacity="0.85" transform="rotate(45,45,45)"/>
+    <rect x="18" y="18" width="54" height="54" rx="8" fill="#FBBF24" opacity="0.4" transform="rotate(45,45,45)"/>
   </g>
-  <!-- Matillion (orange diamond) -->
-  <g transform="translate(1600,600)">
-    <rect x="0" y="0" width="65" height="65" rx="8" fill="#F59E0B" opacity="0.85" transform="rotate(45,32,32)"/>
-    <rect x="12" y="12" width="40" height="40" rx="5" fill="#FBBF24" opacity="0.5" transform="rotate(45,32,32)"/>
+  <!-- VS badge (center, BIG) -->
+  <g transform="translate(880,620)">
+    <line x1="0" y1="100" x2="100" y2="0" stroke="#7C3AED" stroke-width="8" stroke-linecap="round" opacity="0.3"/>
+    <line x1="100" y1="100" x2="0" y2="0" stroke="#EC4899" stroke-width="8" stroke-linecap="round" opacity="0.3"/>
+    <circle cx="50" cy="50" r="32" fill="white" stroke="url(#g5a)" stroke-width="4"/>
+    <text x="50" y="58" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-weight="800" font-size="24" fill="#7C3AED">VS</text>
   </g>
-  <!-- Comparison dots scattered -->
-  <g transform="translate(400,350)">
-    <circle cx="0" cy="0" r="10" fill="#7C3AED" opacity="0.5"/>
-    <circle cx="30" cy="0" r="10" fill="#7C3AED" opacity="0.5"/>
-    <circle cx="60" cy="0" r="10" fill="#7C3AED" opacity="0.5"/>
-    <circle cx="90" cy="0" r="10" fill="#7C3AED" opacity="0.2"/>
+  <!-- Comparison dot ratings scattered -->
+  <g transform="translate(360,380)">
+    <circle cx="0" cy="0" r="14" fill="#7C3AED" opacity="0.5"/><circle cx="38" cy="0" r="14" fill="#7C3AED" opacity="0.5"/>
+    <circle cx="76" cy="0" r="14" fill="#7C3AED" opacity="0.5"/><circle cx="114" cy="0" r="14" fill="#7C3AED" opacity="0.2"/>
   </g>
-  <g transform="translate(400,520)">
-    <circle cx="0" cy="0" r="10" fill="#EC4899" opacity="0.5"/>
-    <circle cx="30" cy="0" r="10" fill="#EC4899" opacity="0.5"/>
-    <circle cx="60" cy="0" r="10" fill="#EC4899" opacity="0.5"/>
-    <circle cx="90" cy="0" r="10" fill="#EC4899" opacity="0.5"/>
+  <g transform="translate(360,540)">
+    <circle cx="0" cy="0" r="14" fill="#EC4899" opacity="0.5"/><circle cx="38" cy="0" r="14" fill="#EC4899" opacity="0.5"/>
+    <circle cx="76" cy="0" r="14" fill="#EC4899" opacity="0.5"/><circle cx="114" cy="0" r="14" fill="#EC4899" opacity="0.5"/>
   </g>
-  <g transform="translate(1400,350)">
-    <circle cx="0" cy="0" r="10" fill="#06B6D4" opacity="0.5"/>
-    <circle cx="30" cy="0" r="10" fill="#06B6D4" opacity="0.5"/>
-    <circle cx="60" cy="0" r="10" fill="#06B6D4" opacity="0.5"/>
-    <circle cx="90" cy="0" r="10" fill="#06B6D4" opacity="0.2"/>
+  <g transform="translate(1340,380)">
+    <circle cx="0" cy="0" r="14" fill="#06B6D4" opacity="0.5"/><circle cx="38" cy="0" r="14" fill="#06B6D4" opacity="0.5"/>
+    <circle cx="76" cy="0" r="14" fill="#06B6D4" opacity="0.5"/><circle cx="114" cy="0" r="14" fill="#06B6D4" opacity="0.2"/>
   </g>
-  <g transform="translate(1400,520)">
-    <circle cx="0" cy="0" r="10" fill="#F59E0B" opacity="0.5"/>
-    <circle cx="30" cy="0" r="10" fill="#F59E0B" opacity="0.5"/>
-    <circle cx="60" cy="0" r="10" fill="#F59E0B" opacity="0.2"/>
-    <circle cx="90" cy="0" r="10" fill="#F59E0B" opacity="0.2"/>
+  <g transform="translate(1340,540)">
+    <circle cx="0" cy="0" r="14" fill="#F59E0B" opacity="0.5"/><circle cx="38" cy="0" r="14" fill="#F59E0B" opacity="0.5"/>
+    <circle cx="76" cy="0" r="14" fill="#F59E0B" opacity="0.2"/><circle cx="114" cy="0" r="14" fill="#F59E0B" opacity="0.2"/>
   </g>
-  <!-- Connection lines between platforms -->
-  <line x1="300" y1="440" x2="880" y2="700" stroke="#7C3AED" stroke-width="2" stroke-dasharray="8,6" opacity="0.15"/>
-  <line x1="300" y1="640" x2="880" y2="720" stroke="#EC4899" stroke-width="2" stroke-dasharray="8,6" opacity="0.15"/>
-  <line x1="1600" y1="440" x2="1040" y2="700" stroke="#06B6D4" stroke-width="2" stroke-dasharray="8,6" opacity="0.15"/>
-  <line x1="1600" y1="640" x2="1040" y2="720" stroke="#F59E0B" stroke-width="2" stroke-dasharray="8,6" opacity="0.15"/>
-  <!-- Use case icons bottom -->
-  <g transform="translate(500,850)">
-    <rect x="0" y="0" width="55" height="55" rx="12" fill="#7C3AED" opacity="0.65"/>
-    <rect x="8" y="8" width="39" height="12" rx="3" fill="white" opacity="0.5"/>
-    <rect x="8" y="24" width="25" height="12" rx="3" fill="white" opacity="0.4"/>
-    <rect x="8" y="38" width="39" height="12" rx="3" fill="white" opacity="0.3"/>
+  <!-- Connection dashes -->
+  <line x1="280" y1="420" x2="880" y2="640" stroke="#7C3AED" stroke-width="2.5" stroke-dasharray="10,8" opacity="0.12"/>
+  <line x1="280" y1="660" x2="880" y2="670" stroke="#EC4899" stroke-width="2.5" stroke-dasharray="10,8" opacity="0.12"/>
+  <line x1="1620" y1="400" x2="1040" y2="640" stroke="#06B6D4" stroke-width="2.5" stroke-dasharray="10,8" opacity="0.12"/>
+  <line x1="1620" y1="640" x2="1040" y2="670" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="10,8" opacity="0.12"/>
+  <!-- Use case icons bottom row -->
+  <g transform="translate(450,800)">
+    <rect x="0" y="0" width="70" height="70" rx="14" fill="#7C3AED" opacity="0.6"/>
+    <rect x="12" y="12" width="46" height="14" rx="4" fill="white" opacity="0.5"/>
+    <rect x="12" y="30" width="30" height="14" rx="4" fill="white" opacity="0.4"/>
+    <rect x="12" y="48" width="46" height="14" rx="4" fill="white" opacity="0.3"/>
   </g>
-  <g transform="translate(700,850)">
-    <circle cx="28" cy="28" r="27" fill="#06B6D4" opacity="0.65"/>
-    <path d="M18,28 Q28,10 38,28 Q28,46 18,28 Z" fill="white" opacity="0.5"/>
+  <g transform="translate(680,800)">
+    <circle cx="35" cy="35" r="34" fill="#06B6D4" opacity="0.6"/>
+    <path d="M22,35 Q35,12 48,35 Q35,58 22,35 Z" fill="white" opacity="0.5"/>
   </g>
-  <g transform="translate(900,850)">
-    <rect x="0" y="0" width="55" height="55" rx="12" fill="#EC4899" opacity="0.65"/>
-    <polyline points="10,38 20,22 30,30 45,15" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+  <g transform="translate(910,800)">
+    <rect x="0" y="0" width="70" height="70" rx="14" fill="#EC4899" opacity="0.6"/>
+    <polyline points="14,50 28,30 42,38 58,18" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
   </g>
-  <g transform="translate(1100,850)">
-    <path d="M28,2 L52,14 L52,38 Q52,54 28,56 Q4,54 4,38 L4,14 Z" fill="#F59E0B" opacity="0.65"/>
-    <polyline points="16,30 24,38 40,22" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(1140,800)">
+    <path d="M35,2 L66,16 L66,46 Q66,68 35,72 Q4,68 4,46 L4,16 Z" fill="#F59E0B" opacity="0.6"/>
+    <polyline points="18,38 28,50 52,28" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
   <!-- Floating accents -->
-  <rect x="600" y="380" width="22" height="22" rx="3" fill="#10B981" opacity="0.25" transform="rotate(45,611,391)"/>
-  <rect x="1300" y="800" width="25" height="25" rx="4" fill="#EC4899" opacity="0.2" transform="rotate(45,1312,812)"/>
-  <circle cx="750" cy="380" r="8" fill="#F59E0B" opacity="0.3"/>
-  <circle cx="1200" cy="380" r="8" fill="#7C3AED" opacity="0.3"/>
-  <!-- Heading -->
-  <text x="960" y="130" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="52" fill="#1E1B4B" letter-spacing="-1">Talend Data Fabric vs. Informatica,</text>
-  <text x="960" y="198" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="52" fill="#1E1B4B" letter-spacing="-1">Fivetran, and Matillion</text>
-  <rect x="810" y="222" width="300" height="5" rx="2.5" fill="url(#g5b)"/>
+  <rect x="600" y="420" width="28" height="28" rx="4" fill="#10B981" opacity="0.2" transform="rotate(45,614,434)"/>
+  <rect x="1250" y="800" width="30" height="30" rx="5" fill="#EC4899" opacity="0.18" transform="rotate(45,1265,815)"/>
+  <circle cx="750" cy="400" r="10" fill="#F59E0B" opacity="0.3"/>
+  <circle cx="1200" cy="400" r="10" fill="#7C3AED" opacity="0.25"/>
+  <!-- === HEADING === -->
+  <text x="960" y="110" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="54" letter-spacing="-1">
+    <tspan font-weight="800" fill="#7C3AED">Talend Data Fabric</tspan>
+    <tspan font-weight="800" fill="#1E1B4B"> vs. </tspan>
+    <tspan font-weight="800" font-style="italic" fill="#EC4899">Informatica</tspan>
+    <tspan font-weight="800" fill="#1E1B4B">,</tspan>
+  </text>
+  <text x="960" y="180" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="54" letter-spacing="-1">
+    <tspan font-weight="800" font-style="italic" fill="#06B6D4">Fivetran</tspan>
+    <tspan font-weight="800" fill="#1E1B4B">, and </tspan>
+    <tspan font-weight="800" font-style="italic" fill="#F59E0B">Matillion</tspan>
+  </text>
+  <rect x="810" y="202" width="300" height="5" rx="2.5" fill="url(#g5b)"/>
   <!-- Subheading -->
-  <text x="960" y="272" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="25" fill="#475569">Compare Platform Capabilities, Governance, Deployment Complexity,</text>
-  <text x="960" y="306" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="25" fill="#475569">and Best-Fit Scenarios for Enterprise Data Teams.</text>
-  <!-- Company branding -->
-  <text x="960" y="980" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="24" fill="#EC4899" letter-spacing="3">THINK FUTURE TECHNOLOGIES</text>
+  <text x="960" y="252" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="400" font-size="24" fill="#475569">Compare Platform Capabilities, Governance, Deployment Complexity,</text>
+  <text x="960" y="286" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="400" font-size="24" fill="#475569">and Best-Fit Scenarios for Enterprise Data Teams.</text>
+  <!-- === BOTTOM BAR === -->
+  <rect x="0" y="960" width="1920" height="120" fill="white" opacity="0.7"/>
+  <rect x="0" y="958" width="1920" height="2" fill="#E2E8F0"/>
+  <circle cx="150" cy="1020" r="38" fill="white" stroke="#EC4899" stroke-width="2.5" stroke-dasharray="6,4"/>
+  <text x="150" y="1026" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="600" font-size="11" fill="#EC4899">YOUR LOGO</text>
+  <text x="960" y="1012" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-weight="700" font-size="26" fill="#EC4899" letter-spacing="4">THINK FUTURE TECHNOLOGIES</text>
+  <text x="960" y="1045" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="500" font-size="18" fill="#64748B">www.tftus.com</text>
   <rect x="0" y="1068" width="1920" height="12" fill="url(#g5b)"/>
   <path d="M0,0 L90,0 L0,90 Z" fill="#EC4899" opacity="0.1"/>
   <path d="M1920,1080 L1830,1080 L1920,990 Z" fill="#7C3AED" opacity="0.1"/>

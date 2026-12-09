@@ -1,107 +1,99 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
   <defs>
-    <linearGradient id="bg4" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="50%" stop-color="#FFF7ED"/>
-      <stop offset="100%" stop-color="#FDF2F8"/>
-    </linearGradient>
-    <linearGradient id="g4a" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#F59E0B"/>
-      <stop offset="100%" stop-color="#EF4444"/>
-    </linearGradient>
-    <linearGradient id="g4b" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#7C3AED"/>
-      <stop offset="100%" stop-color="#EC4899"/>
-    </linearGradient>
-    <linearGradient id="g4c" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#F59E0B"/>
-      <stop offset="30%" stop-color="#EF4444"/>
-      <stop offset="60%" stop-color="#EC4899"/>
-      <stop offset="100%" stop-color="#7C3AED"/>
-    </linearGradient>
-    <linearGradient id="g4d" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#06B6D4"/>
-      <stop offset="100%" stop-color="#2563EB"/>
-    </linearGradient>
+    <linearGradient id="bg4" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="50%" stop-color="#FFF7ED"/><stop offset="100%" stop-color="#FDF2F8"/></linearGradient>
+    <linearGradient id="g4a" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F59E0B"/><stop offset="100%" stop-color="#EF4444"/></linearGradient>
+    <linearGradient id="g4b" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#EC4899"/></linearGradient>
+    <linearGradient id="g4c" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#F59E0B"/><stop offset="30%" stop-color="#EF4444"/><stop offset="60%" stop-color="#EC4899"/><stop offset="100%" stop-color="#7C3AED"/></linearGradient>
+    <linearGradient id="g4d" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#06B6D4"/><stop offset="100%" stop-color="#2563EB"/></linearGradient>
   </defs>
   <rect width="1920" height="1080" fill="url(#bg4)"/>
-  <circle cx="1800" cy="150" r="220" fill="#F59E0B" opacity="0.07"/>
-  <circle cx="120" cy="900" r="240" fill="#EC4899" opacity="0.06"/>
-  <circle cx="200" cy="200" r="180" fill="#7C3AED" opacity="0.05"/>
-  <circle cx="1700" cy="880" r="200" fill="#06B6D4" opacity="0.05"/>
-  <!-- Large dollar/coin icons scattered -->
-  <g transform="translate(150,350)">
-    <circle cx="50" cy="50" r="48" fill="url(#g4a)"/>
-    <text x="50" y="62" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="40" fill="white">$</text>
+  <circle cx="1800" cy="130" r="240" fill="#F59E0B" opacity="0.06"/>
+  <circle cx="100" cy="880" r="260" fill="#EC4899" opacity="0.05"/>
+  <circle cx="180" cy="180" r="200" fill="#7C3AED" opacity="0.05"/>
+  <circle cx="1720" cy="880" r="220" fill="#06B6D4" opacity="0.04"/>
+  <!-- === BIG ICONS === -->
+  <!-- Dollar coin (top-left, BIG) -->
+  <g transform="translate(100,280)">
+    <circle cx="70" cy="70" r="68" fill="url(#g4a)"/>
+    <text x="70" y="85" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-weight="800" font-size="58" fill="white">$</text>
   </g>
-  <g transform="translate(1680,320)">
-    <circle cx="45" cy="45" r="42" fill="url(#g4b)"/>
-    <text x="45" y="57" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="36" fill="white">$</text>
+  <!-- Stacked coins (right, BIG) -->
+  <g transform="translate(1580,280)">
+    <ellipse cx="60" cy="100" rx="55" ry="14" fill="#F59E0B" opacity="0.45"/>
+    <rect x="5" y="70" width="110" height="30" fill="#F59E0B" opacity="0.4"/>
+    <ellipse cx="60" cy="70" rx="55" ry="14" fill="#F59E0B" opacity="0.65"/>
+    <rect x="5" y="40" width="110" height="30" fill="#F59E0B" opacity="0.55"/>
+    <ellipse cx="60" cy="40" rx="55" ry="14" fill="#F59E0B" opacity="0.8"/>
+    <rect x="5" y="10" width="110" height="30" fill="#F59E0B" opacity="0.7"/>
+    <ellipse cx="60" cy="10" rx="55" ry="14" fill="#F59E0B"/>
   </g>
-  <!-- Price tag icon left -->
-  <g transform="translate(120,580)">
-    <path d="M5,40 L40,5 L80,5 L80,45 L45,80 Z" fill="#06B6D4" opacity="0.75"/>
-    <circle cx="65" cy="20" r="8" fill="white" opacity="0.8"/>
+  <!-- Price tag (left-mid, BIG) -->
+  <g transform="translate(100,520)">
+    <path d="M8,55 L55,8 L110,8 L110,63 L63,110 Z" fill="url(#g4d)" opacity="0.8"/>
+    <circle cx="88" cy="30" r="12" fill="white" opacity="0.75"/>
   </g>
-  <!-- Stacked coins right -->
-  <g transform="translate(1620,560)">
-    <ellipse cx="40" cy="65" rx="38" ry="10" fill="#F59E0B" opacity="0.5"/>
-    <rect x="2" y="45" width="76" height="20" fill="#F59E0B" opacity="0.45"/>
-    <ellipse cx="40" cy="45" rx="38" ry="10" fill="#F59E0B" opacity="0.7"/>
-    <rect x="2" y="25" width="76" height="20" fill="#F59E0B" opacity="0.6"/>
-    <ellipse cx="40" cy="25" rx="38" ry="10" fill="#F59E0B" opacity="0.85"/>
-    <rect x="2" y="5" width="76" height="20" fill="#F59E0B" opacity="0.75"/>
-    <ellipse cx="40" cy="5" rx="38" ry="10" fill="#F59E0B"/>
+  <!-- Calculator (right-mid, BIG) -->
+  <g transform="translate(1600,500)">
+    <rect x="0" y="0" width="100" height="130" rx="14" fill="url(#g4b)" opacity="0.85"/>
+    <rect x="12" y="12" width="76" height="30" rx="6" fill="white" opacity="0.3"/>
+    <circle cx="26" cy="62" r="8" fill="white" opacity="0.5"/><circle cx="50" cy="62" r="8" fill="white" opacity="0.5"/><circle cx="74" cy="62" r="8" fill="white" opacity="0.5"/>
+    <circle cx="26" cy="86" r="8" fill="white" opacity="0.5"/><circle cx="50" cy="86" r="8" fill="white" opacity="0.5"/><circle cx="74" cy="86" r="8" fill="white" opacity="0.5"/>
+    <circle cx="26" cy="108" r="8" fill="white" opacity="0.5"/>
+    <rect x="40" y="100" width="42" height="16" rx="6" fill="#F59E0B" opacity="0.85"/>
   </g>
-  <!-- Bar chart bottom-left -->
-  <g transform="translate(250,730)">
-    <rect x="0" y="55" width="30" height="60" rx="6" fill="#06B6D4"/>
-    <rect x="40" y="30" width="30" height="85" rx="6" fill="#7C3AED"/>
-    <rect x="80" y="10" width="30" height="105" rx="6" fill="#EC4899"/>
-    <rect x="120" y="40" width="30" height="75" rx="6" fill="#F59E0B"/>
+  <!-- Bar chart (bottom-left, BIG) -->
+  <g transform="translate(150,700)">
+    <rect x="0" y="70" width="40" height="80" rx="8" fill="#06B6D4"/>
+    <rect x="55" y="40" width="40" height="110" rx="8" fill="#7C3AED"/>
+    <rect x="110" y="10" width="40" height="140" rx="8" fill="#EC4899"/>
+    <rect x="165" y="50" width="40" height="100" rx="8" fill="#F59E0B"/>
+    <rect x="220" y="25" width="40" height="125" rx="8" fill="#10B981"/>
   </g>
-  <!-- Calculator icon right -->
-  <g transform="translate(1600,730)">
-    <rect x="0" y="0" width="70" height="90" rx="10" fill="#7C3AED" opacity="0.8"/>
-    <rect x="8" y="8" width="54" height="22" rx="4" fill="white" opacity="0.3"/>
-    <circle cx="18" cy="45" r="6" fill="white" opacity="0.5"/>
-    <circle cx="35" cy="45" r="6" fill="white" opacity="0.5"/>
-    <circle cx="52" cy="45" r="6" fill="white" opacity="0.5"/>
-    <circle cx="18" cy="63" r="6" fill="white" opacity="0.5"/>
-    <circle cx="35" cy="63" r="6" fill="white" opacity="0.5"/>
-    <circle cx="52" cy="63" r="6" fill="white" opacity="0.5"/>
-    <circle cx="18" cy="78" r="6" fill="white" opacity="0.5"/>
-    <rect x="29" y="72" width="29" height="12" rx="4" fill="#F59E0B" opacity="0.8"/>
+  <!-- Pie chart (bottom-right, BIG) -->
+  <g transform="translate(1560,700)">
+    <circle cx="60" cy="60" r="58" fill="#06B6D4" opacity="0.75"/>
+    <path d="M60,60 L60,2 A58,58 0 0,1 112,88 Z" fill="#EC4899" opacity="0.8"/>
+    <path d="M60,60 L112,88 A58,58 0 0,1 28,108 Z" fill="#F59E0B" opacity="0.8"/>
+    <circle cx="60" cy="60" r="22" fill="white" opacity="0.9"/>
   </g>
-  <!-- Floating colorful accents -->
-  <circle cx="400" cy="250" r="14" fill="#EC4899" opacity="0.4"/>
-  <circle cx="460" cy="180" r="9" fill="#06B6D4" opacity="0.35"/>
-  <circle cx="1500" cy="200" r="12" fill="#10B981" opacity="0.35"/>
-  <rect x="500" y="850" width="25" height="25" rx="4" fill="#7C3AED" opacity="0.2" transform="rotate(45,512,862)"/>
-  <rect x="1400" y="870" width="22" height="22" rx="3" fill="#F59E0B" opacity="0.25" transform="rotate(45,1411,881)"/>
-  <rect x="350" cy="650" y="640" width="20" height="20" rx="3" fill="#EC4899" opacity="0.25" transform="rotate(45,360,650)"/>
-  <!-- Upward trend arrow -->
-  <g transform="translate(300,550)">
-    <polyline points="0,60 30,40 60,50 100,15" fill="none" stroke="#10B981" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
-    <polygon points="92,8 106,8 106,22" fill="#10B981" opacity="0.6"/>
+  <!-- Trend arrow (mid) -->
+  <g transform="translate(300,650)">
+    <polyline points="0,80 40,55 80,65 130,18" fill="none" stroke="#10B981" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"/>
+    <polygon points="122,10 138,10 138,26" fill="#10B981" opacity="0.55"/>
   </g>
-  <!-- Pie slices top-right -->
-  <g transform="translate(1500,130)">
-    <circle cx="40" cy="40" r="35" fill="#06B6D4" opacity="0.7"/>
-    <path d="M40,40 L40,5 A35,35 0 0,1 72,56 Z" fill="#EC4899" opacity="0.75"/>
-    <path d="M40,40 L72,56 A35,35 0 0,1 22,70 Z" fill="#F59E0B" opacity="0.75"/>
-    <circle cx="40" cy="40" r="12" fill="white" opacity="0.85"/>
-  </g>
-  <!-- Heading -->
-  <text x="960" y="420" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="54" fill="#1E1B4B" letter-spacing="-1">Talend Data Fabric Pricing in 2026:</text>
-  <text x="960" y="492" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="54" fill="#1E1B4B" letter-spacing="-1">Editions, Costs, and TCO</text>
-  <rect x="810" y="518" width="300" height="5" rx="2.5" fill="url(#g4c)"/>
+  <!-- Floating accents -->
+  <rect x="420" y="250" width="35" height="35" rx="6" fill="#EC4899" opacity="0.2" transform="rotate(45,437,267)"/>
+  <rect x="1400" y="850" width="30" height="30" rx="5" fill="#06B6D4" opacity="0.2" transform="rotate(45,1415,865)"/>
+  <circle cx="460" cy="180" r="12" fill="#06B6D4" opacity="0.3"/>
+  <circle cx="1500" cy="200" r="14" fill="#10B981" opacity="0.3"/>
+  <!-- === HEADING === -->
+  <text x="960" y="400" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="56" letter-spacing="-1">
+    <tspan font-weight="800" fill="#F59E0B">Talend Data Fabric</tspan>
+    <tspan font-weight="800" fill="#1E1B4B"> </tspan>
+    <tspan font-weight="800" font-style="italic" fill="#EC4899">Pricing</tspan>
+  </text>
+  <text x="960" y="475" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="56" letter-spacing="-1">
+    <tspan font-weight="800" fill="#1E1B4B">in </tspan>
+    <tspan font-weight="800" fill="#7C3AED">2026</tspan>
+    <tspan font-weight="800" fill="#1E1B4B">: </tspan>
+    <tspan font-weight="800" font-style="italic" fill="#06B6D4">Editions</tspan>
+    <tspan font-weight="800" fill="#1E1B4B">, </tspan>
+    <tspan font-weight="800" fill="#10B981">Costs</tspan>
+    <tspan font-weight="800" fill="#1E1B4B">, and </tspan>
+    <tspan font-weight="800" fill="#EF4444">TCO</tspan>
+  </text>
+  <rect x="810" y="500" width="300" height="5" rx="2.5" fill="url(#g4c)"/>
   <!-- Subheading -->
-  <text x="960" y="572" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="26" fill="#475569">Compare Starter, Standard, Premium, and Enterprise Plans, Usage-Based Pricing,</text>
-  <text x="960" y="608" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="26" fill="#475569">Real Contract Benchmarks, and Implementation Costs.</text>
-  <!-- Company branding -->
-  <text x="960" y="980" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="24" fill="#F59E0B" letter-spacing="3">THINK FUTURE TECHNOLOGIES</text>
+  <text x="960" y="555" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="400" font-size="25" fill="#475569">Compare Starter, Standard, Premium, and Enterprise Plans, Usage-Based Pricing,</text>
+  <text x="960" y="590" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="400" font-size="25" fill="#475569">Real Contract Benchmarks, and Implementation Costs.</text>
+  <!-- === BOTTOM BAR === -->
+  <rect x="0" y="960" width="1920" height="120" fill="white" opacity="0.7"/>
+  <rect x="0" y="958" width="1920" height="2" fill="#E2E8F0"/>
+  <circle cx="150" cy="1020" r="38" fill="white" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="6,4"/>
+  <text x="150" y="1026" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="600" font-size="11" fill="#F59E0B">YOUR LOGO</text>
+  <text x="960" y="1012" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-weight="700" font-size="26" fill="#F59E0B" letter-spacing="4">THINK FUTURE TECHNOLOGIES</text>
+  <text x="960" y="1045" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="500" font-size="18" fill="#64748B">www.tftus.com</text>
   <rect x="0" y="1068" width="1920" height="12" fill="url(#g4c)"/>
-  <path d="M0,0 L90,0 L0,90 Z" fill="#F59E0B" opacity="0.12"/>
+  <path d="M0,0 L90,0 L0,90 Z" fill="#F59E0B" opacity="0.1"/>
   <path d="M1920,1080 L1830,1080 L1920,990 Z" fill="#EC4899" opacity="0.1"/>
 </svg>

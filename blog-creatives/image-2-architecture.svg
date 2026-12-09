@@ -1,100 +1,88 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
   <defs>
-    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="50%" stop-color="#EEF2FF"/>
-      <stop offset="100%" stop-color="#FDF2F8"/>
-    </linearGradient>
-    <linearGradient id="g2a" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#2563EB"/>
-      <stop offset="100%" stop-color="#7C3AED"/>
-    </linearGradient>
-    <linearGradient id="g2b" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#EC4899"/>
-      <stop offset="100%" stop-color="#F43F5E"/>
-    </linearGradient>
-    <linearGradient id="g2c" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#06B6D4"/>
-      <stop offset="100%" stop-color="#0EA5E9"/>
-    </linearGradient>
-    <linearGradient id="g2d" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#2563EB"/>
-      <stop offset="30%" stop-color="#7C3AED"/>
-      <stop offset="60%" stop-color="#EC4899"/>
-      <stop offset="100%" stop-color="#F59E0B"/>
-    </linearGradient>
-    <linearGradient id="g2e" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#10B981"/>
-      <stop offset="100%" stop-color="#06B6D4"/>
-    </linearGradient>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="50%" stop-color="#EEF2FF"/><stop offset="100%" stop-color="#FDF2F8"/></linearGradient>
+    <linearGradient id="g2a" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#2563EB"/><stop offset="100%" stop-color="#7C3AED"/></linearGradient>
+    <linearGradient id="g2b" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#EC4899"/><stop offset="100%" stop-color="#F43F5E"/></linearGradient>
+    <linearGradient id="g2c" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#06B6D4"/><stop offset="100%" stop-color="#0EA5E9"/></linearGradient>
+    <linearGradient id="g2d" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#2563EB"/><stop offset="30%" stop-color="#7C3AED"/><stop offset="60%" stop-color="#EC4899"/><stop offset="100%" stop-color="#F59E0B"/></linearGradient>
+    <linearGradient id="g2e" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#10B981"/><stop offset="100%" stop-color="#06B6D4"/></linearGradient>
+    <linearGradient id="g2f" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F59E0B"/><stop offset="100%" stop-color="#F97316"/></linearGradient>
   </defs>
   <rect width="1920" height="1080" fill="url(#bg2)"/>
-  <!-- Large colorful background blobs -->
-  <circle cx="200" cy="200" r="250" fill="#2563EB" opacity="0.06"/>
-  <circle cx="1750" cy="250" r="200" fill="#EC4899" opacity="0.07"/>
-  <circle cx="1800" cy="850" r="280" fill="#7C3AED" opacity="0.05"/>
-  <circle cx="150" cy="850" r="200" fill="#F59E0B" opacity="0.06"/>
-  <!-- Hub and spoke architecture -->
-  <!-- Outer ring -->
-  <circle cx="960" cy="650" r="260" fill="none" stroke="#7C3AED" stroke-width="2" stroke-dasharray="10,8" opacity="0.15"/>
-  <circle cx="960" cy="650" r="180" fill="none" stroke="#2563EB" stroke-width="2" stroke-dasharray="8,6" opacity="0.12"/>
-  <!-- Central hub glow -->
-  <circle cx="960" cy="650" r="90" fill="#7C3AED" opacity="0.08"/>
-  <circle cx="960" cy="650" r="65" fill="url(#g2a)" opacity="0.15"/>
-  <!-- Hub icon: grid/metadata -->
-  <rect x="930" y="625" width="15" height="15" rx="3" fill="#2563EB" opacity="0.8"/>
-  <rect x="950" y="625" width="15" height="15" rx="3" fill="#7C3AED" opacity="0.8"/>
-  <rect x="970" y="625" width="15" height="15" rx="3" fill="#EC4899" opacity="0.8"/>
-  <rect x="930" y="645" width="15" height="15" rx="3" fill="#06B6D4" opacity="0.8"/>
-  <rect x="950" y="645" width="15" height="15" rx="3" fill="#F59E0B" opacity="0.8"/>
-  <rect x="970" y="645" width="15" height="15" rx="3" fill="#10B981" opacity="0.8"/>
-  <rect x="930" y="665" width="15" height="15" rx="3" fill="#F43F5E" opacity="0.8"/>
-  <rect x="950" y="665" width="15" height="15" rx="3" fill="#8B5CF6" opacity="0.8"/>
-  <rect x="970" y="665" width="15" height="15" rx="3" fill="#0EA5E9" opacity="0.8"/>
-  <!-- Spoke lines (colorful) -->
-  <line x1="960" y1="390" x2="960" y2="560" stroke="#2563EB" stroke-width="3" opacity="0.3"/>
-  <line x1="1220" y1="650" x2="1040" y2="650" stroke="#EC4899" stroke-width="3" opacity="0.3"/>
-  <line x1="960" y1="910" x2="960" y2="740" stroke="#06B6D4" stroke-width="3" opacity="0.3"/>
-  <line x1="700" y1="650" x2="880" y2="650" stroke="#10B981" stroke-width="3" opacity="0.3"/>
-  <line x1="1130" y1="470" x2="1020" y2="590" stroke="#F59E0B" stroke-width="3" opacity="0.3"/>
-  <!-- Node: Code brackets (top) -->
-  <circle cx="960" cy="375" r="45" fill="white" stroke="url(#g2a)" stroke-width="3"/>
-  <text x="960" y="384" text-anchor="middle" font-family="monospace" font-weight="700" font-size="28" fill="#2563EB">&lt;/&gt;</text>
-  <!-- Node: Dashboard (right) -->
-  <circle cx="1235" cy="650" r="45" fill="white" stroke="url(#g2b)" stroke-width="3"/>
-  <rect x="1215" y="632" width="12" height="34" rx="3" fill="#EC4899"/>
-  <rect x="1231" y="640" width="12" height="26" rx="3" fill="#F43F5E" opacity="0.7"/>
-  <rect x="1247" y="626" width="12" height="40" rx="3" fill="#EC4899" opacity="0.85"/>
-  <!-- Node: Server (bottom) -->
-  <circle cx="960" cy="925" r="45" fill="white" stroke="url(#g2c)" stroke-width="3"/>
-  <rect x="938" y="908" width="44" height="10" rx="3" fill="#06B6D4"/>
-  <rect x="938" y="922" width="44" height="10" rx="3" fill="#0EA5E9" opacity="0.7"/>
-  <rect x="938" y="936" width="44" height="10" rx="3" fill="#06B6D4" opacity="0.5"/>
-  <!-- Node: Folder (left) -->
-  <circle cx="685" cy="650" r="45" fill="white" stroke="url(#g2e)" stroke-width="3"/>
-  <path d="M665,640 L665,670 L705,670 L705,646 L690,646 L686,640 Z" fill="#10B981"/>
-  <!-- Node: Search (top-right) -->
-  <circle cx="1145" cy="455" r="45" fill="white" stroke="#F59E0B" stroke-width="3"/>
-  <circle cx="1138" cy="448" r="16" fill="none" stroke="#F59E0B" stroke-width="3.5"/>
-  <line x1="1150" y1="460" x2="1163" y2="473" stroke="#F59E0B" stroke-width="3.5" stroke-linecap="round"/>
-  <!-- Colorful floating accents -->
-  <circle cx="300" cy="450" r="18" fill="#EC4899" opacity="0.35"/>
-  <circle cx="250" cy="520" r="12" fill="#F59E0B" opacity="0.3"/>
-  <circle cx="350" cy="380" r="10" fill="#7C3AED" opacity="0.3"/>
-  <circle cx="1620" cy="450" r="16" fill="#06B6D4" opacity="0.35"/>
-  <circle cx="1680" cy="520" r="11" fill="#10B981" opacity="0.3"/>
-  <rect x="420" y="800" width="25" height="25" rx="4" fill="#F59E0B" opacity="0.25" transform="rotate(45,432,812)"/>
-  <rect x="1480" y="820" width="30" height="30" rx="5" fill="#EC4899" opacity="0.2" transform="rotate(45,1495,835)"/>
-  <rect x="500" y="350" width="20" height="20" rx="3" fill="#06B6D4" opacity="0.25" transform="rotate(45,510,360)"/>
-  <!-- Heading -->
-  <text x="960" y="105" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="54" fill="#1E1B4B" letter-spacing="-1">What Is Talend Data Fabric</text>
-  <text x="960" y="175" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="54" fill="#1E1B4B" letter-spacing="-1">and How Does It Work?</text>
-  <rect x="810" y="198" width="300" height="5" rx="2.5" fill="url(#g2d)"/>
+  <circle cx="150" cy="120" r="220" fill="#2563EB" opacity="0.06"/>
+  <circle cx="1800" cy="200" r="250" fill="#EC4899" opacity="0.05"/>
+  <circle cx="1800" cy="880" r="280" fill="#7C3AED" opacity="0.04"/>
+  <circle cx="130" cy="880" r="220" fill="#F59E0B" opacity="0.05"/>
+  <!-- === HUB AND SPOKE (BIG) === -->
+  <circle cx="960" cy="620" r="280" fill="none" stroke="#7C3AED" stroke-width="2.5" stroke-dasharray="12,8" opacity="0.12"/>
+  <circle cx="960" cy="620" r="195" fill="none" stroke="#2563EB" stroke-width="2" stroke-dasharray="8,6" opacity="0.1"/>
+  <!-- Central hub -->
+  <circle cx="960" cy="620" r="100" fill="#7C3AED" opacity="0.07"/>
+  <circle cx="960" cy="620" r="72" fill="url(#g2a)" opacity="0.15"/>
+  <!-- Colorful grid in center (BIG) -->
+  <rect x="920" y="585" width="22" height="22" rx="5" fill="#2563EB" opacity="0.85"/>
+  <rect x="948" y="585" width="22" height="22" rx="5" fill="#7C3AED" opacity="0.85"/>
+  <rect x="976" y="585" width="22" height="22" rx="5" fill="#EC4899" opacity="0.85"/>
+  <rect x="920" y="613" width="22" height="22" rx="5" fill="#06B6D4" opacity="0.85"/>
+  <rect x="948" y="613" width="22" height="22" rx="5" fill="#F59E0B" opacity="0.85"/>
+  <rect x="976" y="613" width="22" height="22" rx="5" fill="#10B981" opacity="0.85"/>
+  <rect x="920" y="641" width="22" height="22" rx="5" fill="#F43F5E" opacity="0.85"/>
+  <rect x="948" y="641" width="22" height="22" rx="5" fill="#8B5CF6" opacity="0.85"/>
+  <rect x="976" y="641" width="22" height="22" rx="5" fill="#0EA5E9" opacity="0.85"/>
+  <!-- Spokes -->
+  <line x1="960" y1="340" x2="960" y2="520" stroke="#2563EB" stroke-width="3.5" opacity="0.25"/>
+  <line x1="1260" y1="620" x2="1060" y2="620" stroke="#EC4899" stroke-width="3.5" opacity="0.25"/>
+  <line x1="960" y1="900" x2="960" y2="720" stroke="#06B6D4" stroke-width="3.5" opacity="0.25"/>
+  <line x1="660" y1="620" x2="860" y2="620" stroke="#10B981" stroke-width="3.5" opacity="0.25"/>
+  <line x1="1170" y1="420" x2="1030" y2="560" stroke="#F59E0B" stroke-width="3.5" opacity="0.25"/>
+  <!-- Node: Code brackets (top, BIG) -->
+  <circle cx="960" cy="325" r="55" fill="white" stroke="url(#g2a)" stroke-width="3.5"/>
+  <text x="960" y="338" text-anchor="middle" font-family="monospace" font-weight="700" font-size="36" fill="#2563EB">&lt;/&gt;</text>
+  <!-- Node: Dashboard (right, BIG) -->
+  <circle cx="1275" cy="620" r="55" fill="white" stroke="url(#g2b)" stroke-width="3.5"/>
+  <rect x="1250" y="596" width="16" height="45" rx="4" fill="#EC4899"/>
+  <rect x="1270" y="608" width="16" height="33" rx="4" fill="#F43F5E" opacity="0.7"/>
+  <rect x="1290" y="590" width="16" height="51" rx="4" fill="#EC4899" opacity="0.85"/>
+  <!-- Node: Server (bottom, BIG) -->
+  <circle cx="960" cy="915" r="55" fill="white" stroke="url(#g2c)" stroke-width="3.5"/>
+  <rect x="932" y="895" width="56" height="12" rx="4" fill="#06B6D4"/>
+  <rect x="932" y="912" width="56" height="12" rx="4" fill="#0EA5E9" opacity="0.7"/>
+  <rect x="932" y="929" width="56" height="12" rx="4" fill="#06B6D4" opacity="0.5"/>
+  <!-- Node: Folder (left, BIG) -->
+  <circle cx="645" cy="620" r="55" fill="white" stroke="url(#g2e)" stroke-width="3.5"/>
+  <path d="M618,608 L618,648 L672,648 L672,616 L650,616 L644,608 Z" fill="#10B981"/>
+  <!-- Node: Search (top-right, BIG) -->
+  <circle cx="1185" cy="405" r="55" fill="white" stroke="#F59E0B" stroke-width="3.5"/>
+  <circle cx="1178" cy="398" r="18" fill="none" stroke="#F59E0B" stroke-width="4"/>
+  <line x1="1192" y1="412" x2="1208" y2="428" stroke="#F59E0B" stroke-width="4" stroke-linecap="round"/>
+  <!-- Floating accents -->
+  <circle cx="300" cy="450" r="20" fill="#EC4899" opacity="0.3"/>
+  <circle cx="240" cy="530" r="14" fill="#F59E0B" opacity="0.25"/>
+  <circle cx="1620" cy="460" r="18" fill="#06B6D4" opacity="0.3"/>
+  <circle cx="1680" cy="540" r="13" fill="#10B981" opacity="0.25"/>
+  <rect x="420" y="800" width="30" height="30" rx="5" fill="#F59E0B" opacity="0.2" transform="rotate(45,435,815)"/>
+  <rect x="1480" y="820" width="35" height="35" rx="6" fill="#EC4899" opacity="0.18" transform="rotate(45,1497,837)"/>
+  <rect x="500" y="350" width="25" height="25" rx="4" fill="#06B6D4" opacity="0.2" transform="rotate(45,512,362)"/>
+  <!-- === HEADING === -->
+  <text x="960" y="105" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="56" letter-spacing="-1">
+    <tspan font-weight="800" fill="#1E1B4B">What Is </tspan>
+    <tspan font-weight="800" fill="#2563EB">Talend Data Fabric</tspan>
+  </text>
+  <text x="960" y="178" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="56" letter-spacing="-1">
+    <tspan font-weight="800" fill="#1E1B4B">and </tspan>
+    <tspan font-weight="800" font-style="italic" fill="#EC4899">How Does It Work?</tspan>
+  </text>
+  <rect x="810" y="200" width="300" height="5" rx="2.5" fill="url(#g2d)"/>
   <!-- Subheading -->
-  <text x="960" y="248" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="24" fill="#64748B">Understanding the Metadata-Driven Architecture Connecting Talend Studio,</text>
-  <text x="960" y="282" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="24" fill="#64748B">Job Server, Talend Administration Center, Repository, and Data Inventory.</text>
-  <!-- Company branding -->
-  <text x="960" y="1010" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="24" fill="#2563EB" letter-spacing="3">THINK FUTURE TECHNOLOGIES</text>
+  <text x="960" y="248" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="400" font-size="23" fill="#64748B">Understanding the Metadata-Driven Architecture Connecting Talend Studio,</text>
+  <text x="960" y="280" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="400" font-size="23" fill="#64748B">Job Server, Talend Administration Center, Repository, and Data Inventory.</text>
+  <!-- === BOTTOM BAR === -->
+  <rect x="0" y="960" width="1920" height="120" fill="white" opacity="0.7"/>
+  <rect x="0" y="958" width="1920" height="2" fill="#E2E8F0"/>
+  <circle cx="150" cy="1020" r="38" fill="white" stroke="#2563EB" stroke-width="2.5" stroke-dasharray="6,4"/>
+  <text x="150" y="1026" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="600" font-size="11" fill="#2563EB">YOUR LOGO</text>
+  <text x="960" y="1012" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-weight="700" font-size="26" fill="#2563EB" letter-spacing="4">THINK FUTURE TECHNOLOGIES</text>
+  <text x="960" y="1045" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="500" font-size="18" fill="#64748B">www.tftus.com</text>
   <rect x="0" y="1068" width="1920" height="12" fill="url(#g2d)"/>
   <path d="M0,0 L90,0 L0,90 Z" fill="#2563EB" opacity="0.1"/>
   <path d="M1920,1080 L1830,1080 L1920,990 Z" fill="#EC4899" opacity="0.1"/>

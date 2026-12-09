@@ -1,125 +1,101 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
   <defs>
-    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="40%" stop-color="#ECFDF5"/>
-      <stop offset="100%" stop-color="#EEF2FF"/>
-    </linearGradient>
-    <linearGradient id="g3a" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#10B981"/>
-      <stop offset="100%" stop-color="#06B6D4"/>
-    </linearGradient>
-    <linearGradient id="g3b" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#7C3AED"/>
-      <stop offset="100%" stop-color="#2563EB"/>
-    </linearGradient>
-    <linearGradient id="g3c" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#F59E0B"/>
-      <stop offset="100%" stop-color="#EF4444"/>
-    </linearGradient>
-    <linearGradient id="g3d" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#10B981"/>
-      <stop offset="30%" stop-color="#06B6D4"/>
-      <stop offset="60%" stop-color="#7C3AED"/>
-      <stop offset="100%" stop-color="#EC4899"/>
-    </linearGradient>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="40%" stop-color="#ECFDF5"/><stop offset="100%" stop-color="#EEF2FF"/></linearGradient>
+    <linearGradient id="g3a" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#10B981"/><stop offset="100%" stop-color="#06B6D4"/></linearGradient>
+    <linearGradient id="g3b" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#2563EB"/></linearGradient>
+    <linearGradient id="g3c" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#EC4899"/><stop offset="100%" stop-color="#F43F5E"/></linearGradient>
+    <linearGradient id="g3d" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#10B981"/><stop offset="30%" stop-color="#06B6D4"/><stop offset="60%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#EC4899"/></linearGradient>
+    <linearGradient id="g3e" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F59E0B"/><stop offset="100%" stop-color="#F97316"/></linearGradient>
   </defs>
   <rect width="1920" height="1080" fill="url(#bg3)"/>
-  <!-- Background blobs -->
-  <circle cx="1800" cy="150" r="220" fill="#10B981" opacity="0.07"/>
-  <circle cx="120" cy="950" r="250" fill="#06B6D4" opacity="0.06"/>
-  <circle cx="1750" cy="900" r="200" fill="#EC4899" opacity="0.06"/>
-  <circle cx="200" cy="200" r="180" fill="#F59E0B" opacity="0.06"/>
-  <!-- Scattered colorful icons -->
-  <!-- Large plug/connector icon left -->
-  <g transform="translate(120,350)">
-    <circle cx="45" cy="45" r="40" fill="url(#g3b)" opacity="0.85"/>
-    <circle cx="45" cy="38" r="12" fill="none" stroke="white" stroke-width="3"/>
-    <line x1="45" y1="50" x2="45" y2="72" stroke="white" stroke-width="3" stroke-linecap="round"/>
-    <line x1="36" y1="26" x2="36" y2="16" stroke="white" stroke-width="3" stroke-linecap="round"/>
-    <line x1="54" y1="26" x2="54" y2="16" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="1800" cy="120" r="240" fill="#10B981" opacity="0.06"/>
+  <circle cx="100" cy="920" r="260" fill="#06B6D4" opacity="0.05"/>
+  <circle cx="1750" cy="880" r="220" fill="#EC4899" opacity="0.05"/>
+  <circle cx="180" cy="180" r="200" fill="#F59E0B" opacity="0.05"/>
+  <!-- === BIG ICONS === -->
+  <!-- Connector/plug icon (top-left) -->
+  <g transform="translate(100,300)">
+    <circle cx="60" cy="60" r="58" fill="url(#g3b)"/>
+    <circle cx="60" cy="48" r="16" fill="none" stroke="white" stroke-width="4"/>
+    <line x1="60" y1="64" x2="60" y2="95" stroke="white" stroke-width="4" stroke-linecap="round"/>
+    <line x1="48" y1="32" x2="48" y2="18" stroke="white" stroke-width="4" stroke-linecap="round"/>
+    <line x1="72" y1="32" x2="72" y2="18" stroke="white" stroke-width="4" stroke-linecap="round"/>
   </g>
-  <!-- Pipeline flow right -->
-  <g transform="translate(1550,350)">
-    <rect x="0" y="10" width="50" height="35" rx="8" fill="#06B6D4" opacity="0.7"/>
-    <line x1="50" y1="28" x2="90" y2="28" stroke="#06B6D4" stroke-width="3"/>
-    <polygon points="88,20 102,28 88,36" fill="#06B6D4"/>
-    <rect x="100" y="10" width="50" height="35" rx="8" fill="#7C3AED" opacity="0.7"/>
-    <line x1="150" y1="28" x2="190" y2="28" stroke="#7C3AED" stroke-width="3"/>
-    <polygon points="188,20 202,28 188,36" fill="#7C3AED"/>
-    <rect x="200" y="10" width="50" height="35" rx="8" fill="#EC4899" opacity="0.7"/>
+  <!-- Pipeline flow (top-right) -->
+  <g transform="translate(1520,280)">
+    <rect x="0" y="15" width="70" height="50" rx="12" fill="#06B6D4" opacity="0.75"/>
+    <line x1="70" y1="40" x2="120" y2="40" stroke="#06B6D4" stroke-width="4"/>
+    <polygon points="118,30 136,40 118,50" fill="#06B6D4"/>
+    <rect x="135" y="15" width="70" height="50" rx="12" fill="#7C3AED" opacity="0.75"/>
+    <line x1="205" y1="40" x2="255" y2="40" stroke="#7C3AED" stroke-width="4"/>
+    <polygon points="253,30 271,40 253,50" fill="#7C3AED"/>
+    <rect x="270" y="15" width="70" height="50" rx="12" fill="#EC4899" opacity="0.75"/>
   </g>
-  <!-- Quality checkmark bottom-left -->
-  <g transform="translate(200,700)">
-    <circle cx="45" cy="45" r="42" fill="url(#g3a)"/>
-    <polyline points="22,45 38,62 68,30" fill="none" stroke="white" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Quality checkmark (bottom-left, BIG) -->
+  <g transform="translate(120,650)">
+    <circle cx="60" cy="60" r="58" fill="url(#g3a)"/>
+    <polyline points="30,60 50,82 92,38" fill="none" stroke="white" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
-  <!-- Shield bottom-right -->
-  <g transform="translate(1620,650)">
-    <path d="M42,0 L80,16 L80,50 Q80,82 42,92 Q4,82 4,50 L4,16 Z" fill="url(#g3c)"/>
-    <polyline points="24,46 36,60 62,34" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Shield (bottom-right, BIG) -->
+  <g transform="translate(1620,600)">
+    <path d="M55,0 L105,22 L105,65 Q105,105 55,118 Q5,105 5,65 L5,22 Z" fill="url(#g3c)"/>
+    <polyline points="30,58 46,76 82,42" fill="none" stroke="white" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
-  <!-- Star/trust icon top-right -->
-  <g transform="translate(1680,120)">
-    <polygon points="35,0 42,22 65,22 46,36 53,58 35,44 17,58 24,36 5,22 28,22" fill="#F59E0B"/>
-    <polygon points="35,12 40,28 55,28 42,36 47,50 35,42 23,50 28,36 15,28 30,28" fill="white" opacity="0.4"/>
+  <!-- Star/trust (right-mid) -->
+  <g transform="translate(1600,420)">
+    <polygon points="50,0 62,32 96,32 68,52 78,84 50,64 22,84 32,52 4,32 38,32" fill="#F59E0B"/>
+    <polygon points="50,14 58,36 80,36 62,48 68,68 50,56 32,68 38,48 20,36 42,36" fill="white" opacity="0.35"/>
   </g>
-  <!-- User/self-service icon left -->
-  <g transform="translate(150,550)">
-    <circle cx="30" cy="18" r="14" fill="#F59E0B" opacity="0.85"/>
-    <path d="M8,55 Q8,38 30,34 Q52,38 52,55" fill="#F59E0B" opacity="0.65"/>
+  <!-- User icon (left-mid) -->
+  <g transform="translate(130,500)">
+    <circle cx="40" cy="22" r="20" fill="url(#g3e)" opacity="0.9"/>
+    <path d="M8,72 Q8,48 40,42 Q72,48 72,72" fill="#F59E0B" opacity="0.65"/>
   </g>
-  <!-- Spreadsheet/grid icon right -->
-  <g transform="translate(1580,530)">
-    <rect x="0" y="0" width="80" height="60" rx="8" fill="#7C3AED" opacity="0.2" stroke="#7C3AED" stroke-width="2"/>
-    <line x1="27" y1="0" x2="27" y2="60" stroke="#7C3AED" stroke-width="1.5" opacity="0.4"/>
-    <line x1="54" y1="0" x2="54" y2="60" stroke="#7C3AED" stroke-width="1.5" opacity="0.4"/>
-    <line x1="0" y1="20" x2="80" y2="20" stroke="#7C3AED" stroke-width="1.5" opacity="0.4"/>
-    <line x1="0" y1="40" x2="80" y2="40" stroke="#7C3AED" stroke-width="1.5" opacity="0.4"/>
+  <!-- Colorful data dots row (bottom) -->
+  <g transform="translate(450,790)">
+    <circle cx="0" cy="0" r="20" fill="#2563EB" opacity="0.55"/><circle cx="52" cy="0" r="20" fill="#EC4899" opacity="0.55"/>
+    <circle cx="104" cy="0" r="20" fill="#F59E0B" opacity="0.55"/><circle cx="156" cy="0" r="20" fill="#10B981" opacity="0.55"/>
+    <circle cx="208" cy="0" r="20" fill="#7C3AED" opacity="0.55"/><circle cx="260" cy="0" r="20" fill="#06B6D4" opacity="0.55"/>
+    <circle cx="312" cy="0" r="20" fill="#F43F5E" opacity="0.55"/><circle cx="364" cy="0" r="20" fill="#0EA5E9" opacity="0.55"/>
+    <circle cx="416" cy="0" r="20" fill="#D946EF" opacity="0.55"/><circle cx="468" cy="0" r="20" fill="#14B8A6" opacity="0.55"/>
+    <circle cx="520" cy="0" r="20" fill="#F97316" opacity="0.55"/><circle cx="572" cy="0" r="20" fill="#6366F1" opacity="0.55"/>
+    <circle cx="624" cy="0" r="20" fill="#EF4444" opacity="0.55"/><circle cx="676" cy="0" r="20" fill="#84CC16" opacity="0.55"/>
+    <circle cx="728" cy="0" r="20" fill="#A855F7" opacity="0.55"/><circle cx="780" cy="0" r="20" fill="#0891B2" opacity="0.55"/>
+    <circle cx="832" cy="0" r="20" fill="#E11D48" opacity="0.55"/><circle cx="884" cy="0" r="20" fill="#65A30D" opacity="0.55"/>
+    <circle cx="936" cy="0" r="20" fill="#7C3AED" opacity="0.55"/><circle cx="988" cy="0" r="20" fill="#06B6D4" opacity="0.55"/>
   </g>
-  <!-- Floating colorful circles -->
-  <circle cx="400" cy="200" r="14" fill="#EC4899" opacity="0.4"/>
-  <circle cx="460" cy="260" r="9" fill="#06B6D4" opacity="0.35"/>
-  <circle cx="350" cy="280" r="11" fill="#F59E0B" opacity="0.3"/>
-  <circle cx="1450" cy="200" r="16" fill="#10B981" opacity="0.35"/>
-  <circle cx="1500" cy="260" r="10" fill="#7C3AED" opacity="0.3"/>
-  <!-- Floating diamonds -->
-  <rect x="500" y="800" width="28" height="28" rx="4" fill="#EC4899" opacity="0.25" transform="rotate(45,514,814)"/>
-  <rect x="1400" y="850" width="22" height="22" rx="3" fill="#06B6D4" opacity="0.25" transform="rotate(45,1411,861)"/>
-  <rect x="80" cy="480" y="470" width="20" height="20" rx="3" fill="#10B981" opacity="0.3" transform="rotate(45,90,480)"/>
-  <!-- Colorful dots row bottom -->
-  <g transform="translate(600,880)">
-    <circle cx="0" cy="0" r="16" fill="#2563EB" opacity="0.6"/>
-    <circle cx="45" cy="0" r="16" fill="#EC4899" opacity="0.6"/>
-    <circle cx="90" cy="0" r="16" fill="#F59E0B" opacity="0.6"/>
-    <circle cx="135" cy="0" r="16" fill="#10B981" opacity="0.6"/>
-    <circle cx="180" cy="0" r="16" fill="#7C3AED" opacity="0.6"/>
-    <circle cx="225" cy="0" r="16" fill="#06B6D4" opacity="0.6"/>
-    <circle cx="270" cy="0" r="16" fill="#F43F5E" opacity="0.6"/>
-    <circle cx="315" cy="0" r="16" fill="#0EA5E9" opacity="0.6"/>
-    <circle cx="360" cy="0" r="16" fill="#D946EF" opacity="0.6"/>
-    <circle cx="405" cy="0" r="16" fill="#14B8A6" opacity="0.6"/>
-    <circle cx="450" cy="0" r="16" fill="#F97316" opacity="0.6"/>
-    <circle cx="495" cy="0" r="16" fill="#6366F1" opacity="0.6"/>
-    <circle cx="540" cy="0" r="16" fill="#EF4444" opacity="0.6"/>
-    <circle cx="585" cy="0" r="16" fill="#84CC16" opacity="0.6"/>
-    <circle cx="630" cy="0" r="16" fill="#A855F7" opacity="0.6"/>
+  <!-- Trust bar (bottom) -->
+  <g transform="translate(300,850)">
+    <rect x="0" y="0" width="500" height="16" rx="8" fill="#E2E8F0"/>
+    <rect x="0" y="0" width="425" height="16" rx="8" fill="url(#g3a)"/>
   </g>
-  <!-- Trust bar -->
-  <g transform="translate(300,780)">
-    <rect x="0" y="0" width="400" height="14" rx="7" fill="#E2E8F0"/>
-    <rect x="0" y="0" width="340" height="14" rx="7" fill="url(#g3a)"/>
-  </g>
-  <!-- Heading -->
-  <text x="960" y="420" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="52" fill="#1E1B4B" letter-spacing="-1">Talend Data Fabric: Core Features for</text>
-  <text x="960" y="490" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="52" fill="#1E1B4B" letter-spacing="-1">Enterprise Data Management</text>
-  <rect x="810" y="515" width="300" height="5" rx="2.5" fill="url(#g3d)"/>
+  <!-- Floating accents -->
+  <rect x="420" y="230" width="30" height="30" rx="5" fill="#EC4899" opacity="0.2" transform="rotate(45,435,245)"/>
+  <rect x="1400" y="800" width="35" height="35" rx="5" fill="#06B6D4" opacity="0.2" transform="rotate(45,1417,817)"/>
+  <!-- === HEADING === -->
+  <text x="960" y="405" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="54" letter-spacing="-1">
+    <tspan font-weight="800" fill="#10B981">Talend Data Fabric</tspan>
+    <tspan font-weight="800" fill="#1E1B4B">: </tspan>
+    <tspan font-weight="800" font-style="italic" fill="#7C3AED">Core Features</tspan>
+  </text>
+  <text x="960" y="478" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="54" letter-spacing="-1">
+    <tspan font-weight="800" fill="#1E1B4B">for </tspan>
+    <tspan font-weight="800" fill="#EC4899">Enterprise</tspan>
+    <tspan font-weight="800" fill="#1E1B4B"> Data </tspan>
+    <tspan font-weight="800" font-style="italic" fill="#F59E0B">Management</tspan>
+  </text>
+  <rect x="810" y="502" width="300" height="5" rx="2.5" fill="url(#g3d)"/>
   <!-- Subheading -->
-  <text x="960" y="568" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="26" fill="#475569">Explore Pre-Built Connectors, ETL and ELT Pipelines, Data Quality, Trust Score,</text>
-  <text x="960" y="604" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="26" fill="#475569">Governance, and Self-Service Data Preparation.</text>
-  <!-- Company branding -->
-  <text x="960" y="980" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="24" fill="#10B981" letter-spacing="3">THINK FUTURE TECHNOLOGIES</text>
+  <text x="960" y="552" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="400" font-size="24" fill="#475569">Explore Pre-Built Connectors, ETL and ELT Pipelines, Data Quality, Trust Score,</text>
+  <text x="960" y="586" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="400" font-size="24" fill="#475569">Governance, and Self-Service Data Preparation.</text>
+  <!-- === BOTTOM BAR === -->
+  <rect x="0" y="960" width="1920" height="120" fill="white" opacity="0.7"/>
+  <rect x="0" y="958" width="1920" height="2" fill="#E2E8F0"/>
+  <circle cx="150" cy="1020" r="38" fill="white" stroke="#10B981" stroke-width="2.5" stroke-dasharray="6,4"/>
+  <text x="150" y="1026" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="600" font-size="11" fill="#10B981">YOUR LOGO</text>
+  <text x="960" y="1012" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-weight="700" font-size="26" fill="#10B981" letter-spacing="4">THINK FUTURE TECHNOLOGIES</text>
+  <text x="960" y="1045" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="500" font-size="18" fill="#64748B">www.tftus.com</text>
   <rect x="0" y="1068" width="1920" height="12" fill="url(#g3d)"/>
-  <path d="M0,0 L90,0 L0,90 Z" fill="#10B981" opacity="0.12"/>
+  <path d="M0,0 L90,0 L0,90 Z" fill="#10B981" opacity="0.1"/>
   <path d="M1920,1080 L1830,1080 L1920,990 Z" fill="#7C3AED" opacity="0.1"/>
 </svg>
